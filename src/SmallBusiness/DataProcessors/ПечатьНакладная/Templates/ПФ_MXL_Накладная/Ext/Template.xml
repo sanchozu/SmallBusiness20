@@ -3232,7 +3232,16 @@
 			<c>
 				<c>
 					<f>94</f>
-					<parameter>РасшифровкаПодписиКонтрагента</parameter>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>[РасшифровкаПодписиКонтрагента], [ДолжностьКонтрагента]</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>[РасшифровкаПодписиКонтрагента], [ДолжностьКонтрагента]</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
@@ -3838,7 +3847,16 @@
 			<c>
 				<c>
 					<f>94</f>
-					<parameter>РасшифровкаПодписиКонтрагента</parameter>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>[РасшифровкаПодписиКонтрагента], [ДолжностьКонтрагента]</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>[РасшифровкаПодписиКонтрагента], [ДолжностьКонтрагента]</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
@@ -5337,7 +5355,7 @@
 		<width>24</width>
 		<horizontalAlignment>Justify</horizontalAlignment>
 		<verticalAlignment>Top</verticalAlignment>
-		<fillType>Parameter</fillType>
+		<fillType>Template</fillType>
 	</format>
 	<format>
 		<font>10</font>

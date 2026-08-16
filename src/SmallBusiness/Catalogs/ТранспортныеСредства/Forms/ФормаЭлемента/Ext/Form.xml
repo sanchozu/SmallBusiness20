@@ -402,6 +402,11 @@
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
+				<InputField name="МестоХраненияАвтомобиля" id="105">
+					<DataPath>Объект.МестоХраненияАвтомобиля</DataPath>
+					<ContextMenu name="МестоХраненияАвтомобиляКонтекстноеМеню" id="106"/>
+					<ExtendedTooltip name="МестоХраненияАвтомобиляРасширеннаяПодсказка" id="107"/>
+				</InputField>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="53">

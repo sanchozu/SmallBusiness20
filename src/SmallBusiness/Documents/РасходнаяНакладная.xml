@@ -1442,6 +1442,7 @@
 					<Type>
 						<v8:Type>cfg:DocumentRef.ПеремещениеЗапасов</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПриходнаяНакладная</v8:Type>
+						<v8:Type>cfg:DocumentRef.ЗаказПокупателя</v8:Type>
 						<v8:Type>cfg:DocumentRef.СборкаЗапасов</v8:Type>
 						<v8:Type>cfg:DocumentRef.СчетНаОплату</v8:Type>
 						<v8:Type>cfg:DocumentRef.ПриемИПередачаВРемонт</v8:Type>
