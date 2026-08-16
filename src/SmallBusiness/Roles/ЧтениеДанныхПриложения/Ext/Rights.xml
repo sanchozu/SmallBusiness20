@@ -670,13 +670,6 @@
 		</right>
 	</object>
 	<object>
-		<name>CommonCommand.СтраницаМобильноеПриложениеНаGooglePlay</name>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.АналогиНоменклатуры</name>
 		<right>
 			<name>Read</name>
@@ -3168,13 +3161,6 @@
 		</right>
 	</object>
 	<object>
-		<name>CommonCommand.СтраницаМобильноеПриложениеНаAppStore</name>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СтруктурныеЕдиницы.Command.ОткрытьСписокПодразделений</name>
 		<right>
 			<name>View</name>
@@ -3194,13 +3180,6 @@
 			<name>Use</name>
 			<value>true</value>
 		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -18187,13 +18166,6 @@
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>CommonCommand.МобильноеПриложение</name>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>

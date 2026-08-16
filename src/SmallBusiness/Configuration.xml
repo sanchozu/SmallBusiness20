@@ -57,7 +57,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</xr:Item>
 			</DefaultRoles>
 			<Vendor>NetHelp</Vendor>
-			<Version>2.0.1.1</Version>
+			<Version>2.0.1.2</Version>
 			<UpdateCatalogAddress>http://downloads.bas-soft.eu/tmplts/</UpdateCatalogAddress>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<UseManagedFormInOrdinaryApplication>true</UseManagedFormInOrdinaryApplication>
@@ -4434,7 +4434,6 @@
 			<CommonCommand>ИнтеграцияСИнтернетМагазином</CommonCommand>
 			<CommonCommand>ИнформацияИПоддержка</CommonCommand>
 			<CommonCommand>ИсторияИзменений</CommonCommand>
-			<CommonCommand>МобильноеПриложение</CommonCommand>
 			<CommonCommand>МусорнаяКорзина</CommonCommand>
 			<CommonCommand>Напомнить</CommonCommand>
 			<CommonCommand>НастроитьОтправкуSMS</CommonCommand>
@@ -4513,8 +4512,6 @@
 			<CommonCommand>СоздатьЗадачуСотрудника</CommonCommand>
 			<CommonCommand>СоздатьРезервнуюКопию</CommonCommand>
 			<CommonCommand>СоставОтправляемыхДанных</CommonCommand>
-			<CommonCommand>СтраницаМобильноеПриложениеНаAppStore</CommonCommand>
-			<CommonCommand>СтраницаМобильноеПриложениеНаGooglePlay</CommonCommand>
 			<CommonCommand>СтраницаПродуктаНаСайте1С</CommonCommand>
 			<CommonCommand>СценарииСинхронизации</CommonCommand>
 			<CommonCommand>ТестированиеИИсправлениеОбластиДанных</CommonCommand>

@@ -647,7 +647,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.СчетНаОплатуПоставщика</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ТипДиаграммы_КруговаяОбъемная</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ПроверкаНеУспешна20</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.МобильноеПриложение</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d34c9556-db13-4f83-8cc3-5082110bfd57</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ТипДиаграммы_ИзометрическаяЛента</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.УдалитьОткрытьЗапасы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.СостоянияСобытийКалендаря</xr:Item>

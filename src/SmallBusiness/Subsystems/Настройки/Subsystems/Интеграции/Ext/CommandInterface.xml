@@ -11,7 +11,7 @@
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение">
+		<Command name="0:2165686f-4b46-485c-bd64-7d0a8d0db318">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
@@ -58,7 +58,7 @@
 		</Command>
 	</CommandsVisibility>
 	<CommandsPlacement>
-		<Command name="ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение">
+		<Command name="0:2165686f-4b46-485c-bd64-7d0a8d0db318">
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 			<Placement>Auto</Placement>
 		</Command>
@@ -73,7 +73,7 @@
 		<Command name="DataProcessor.ПанельАдминистрированияИнтеграцийУНФ.Command.КаналыПродаж">
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
-		<Command name="ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение">
+		<Command name="0:2165686f-4b46-485c-bd64-7d0a8d0db318">
 			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="DataProcessor.ПанельАдминистрированияИнтеграцийУНФ.Command.ОблачнаяТелефония">

@@ -24,7 +24,6 @@
 				<xr:Object>Subsystem.Настройки</xr:Object>
 				<xr:Object>Subsystem.Продажи</xr:Object>
 				<xr:Object>Subsystem.Склад</xr:Object>
-				<xr:Object>ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение</xr:Object>
 				<xr:Object>CommonCommand.ПанельОтчетов_ОсновнойРаздел</xr:Object>
 				<xr:Object>Catalog.БанковскиеСчета</xr:Object>
 				<xr:Object>Catalog.ВидыЦен</xr:Object>

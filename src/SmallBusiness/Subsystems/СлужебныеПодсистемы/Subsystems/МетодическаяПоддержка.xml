@@ -22,8 +22,8 @@
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">81d0b235-c8b7-4187-8c46-5e6b10d05598</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.СтраницаПродуктаНаСайте1С</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.СтраницаМобильноеПриложениеНаAppStore</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.СтраницаМобильноеПриложениеНаGooglePlay</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">2107d70f-04ca-482b-8702-c11f9057d359</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">06ee3404-8d9a-4307-8a83-9dbe387cf19b</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ИспользоватьВидеоматериалы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">FunctionalOption.ИспользоватьВидеоматериалы</xr:Item>
 			</Content>

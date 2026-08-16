@@ -25,6 +25,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьРасчетФинансовогоРезультата</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>InformationRegister.СвязиКонтрагентЛид</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -34,6 +38,10 @@
 	</Item>
 	<Item>
 		<Metadata>Catalog.ЗаписиКалендаряСотрудника</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуНастройки</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -281,6 +289,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьБанкИКассу</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.ФункциональнаяОпцияИспользоватьСервисЗакупкаТоваров</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -349,6 +361,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьТекущиеДела</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.УдалитьЭтоМобильноеПриложение</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -373,11 +389,19 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьПереходКСпискуНоменклатурыВГлавном</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.ФискальныеСпособыОплат</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
 		<Metadata>InformationRegister.ЗаказыПокупателейССайта</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьДокументыПоЗакупкам</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -405,6 +429,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьПрисоединенныеФайлы</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>InformationRegister.СостоянияОригиналовПервичныхДокументов</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -413,11 +441,23 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьМакетОписанияИзменений</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.УдалитьБланкиДоговоров</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ТекущийРежимЗапускаУНФ</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>InformationRegister.ЗначенияГруппДоступа</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьИсточникиПривлечения</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -510,6 +550,10 @@
 	</Item>
 	<Item>
 		<Metadata>Catalog.УсловияНачисленияПремийПоЛичнымПродажам</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьАнализБизнеса</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -657,6 +701,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьСчетаУчета</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Document.ВыгрузкаРегламентированныхОтчетов</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -765,6 +813,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьМаршрутныеЛисты</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.БанковскиеСчета</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -817,6 +869,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуЗакупки</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.ФункциональнаяОпцияИспользоватьЭтапыПроизводства</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -861,6 +917,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьФинансовыеОперации</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Document.ПереоценкаВРозницеСуммовойУчет</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -869,8 +929,16 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьКомандуПереходаКМП</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.ФункциональнаяОпцияУчетПоНесколькимПодразделениям</Metadata>
 		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьДоговорыКонтрагентов</Metadata>
+		<AutoRecord>Allow</AutoRecord>
 	</Item>
 	<Item>
 		<Metadata>InformationRegister.НаследованиеНастроекПравОбъектов</Metadata>
@@ -893,7 +961,15 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ФункциональнаяОпцияСуммовойУчетВРознице</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Document.ВыемкаНаличных</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьБыстрыеДействия</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -990,6 +1066,10 @@
 	</Item>
 	<Item>
 		<Metadata>Catalog.ЛицензииПоставщиковАлкогольнойПродукции</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьПереходКСпискуПокупателей</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1130,6 +1210,10 @@
 	</Item>
 	<Item>
 		<Metadata>InformationRegister.ЗначенияГруппДоступаПоУмолчанию</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьАктыВыполненныхРабот</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1293,6 +1377,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьДокументПеремещение</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Document.Взаимозачет</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -1370,6 +1458,10 @@
 	</Item>
 	<Item>
 		<Metadata>InformationRegister.СотрудникиПользователя</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.СчетУчетаЗапасовДляНоменклатурыПоУмолчанию</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1465,6 +1557,14 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьСписаниеНаРасходы</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьДокументыПоСкладу</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.СостоянияЗаказНарядов</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -1482,6 +1582,10 @@
 	</Item>
 	<Item>
 		<Metadata>Document.СписаниеВА</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьПередачуВЭксплуатацию</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1514,6 +1618,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ФункциональнаяОпцияИспользоватьПланПродаж</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьБанковскиеСчета</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1550,6 +1658,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ФункциональнаяОпцияИспользоватьПодключаемоеОборудование</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуСклад</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1594,6 +1706,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ПрайсЛистВыводитьПолноеНаименование</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьЗаданияНаРаботу</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1642,6 +1758,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.АдресаСерверовМетокВремени</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьРаспределениеЗатрат</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1761,6 +1881,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуДеньги</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Document.КассоваяСмена</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -1785,16 +1909,16 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
-		<Metadata>Constant.ИспользоватьПолнотекстовыйПоиск</Metadata>
-		<AutoRecord>Deny</AutoRecord>
-	</Item>
-	<Item>
 		<Metadata>Constant.ДополнительныйЯзык2</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
 		<Metadata>Catalog.СчетНаОплатуПоставщикаПрисоединенныеФайлы</Metadata>
 		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьФормуИнформационногоЦентра</Metadata>
+		<AutoRecord>Allow</AutoRecord>
 	</Item>
 	<Item>
 		<Metadata>AccumulationRegister.ПодарочныеСертификаты</Metadata>
@@ -2045,6 +2169,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуCRM</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.ИспользоватьНесколькоПроизводственныхКалендарей</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2110,6 +2238,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ИспользоватьРучноеРаспределениеМатериаловПоУмолчанию</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьДокументыПоБанку</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -2185,6 +2317,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьВидыЦен</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Document.АктОРасхождениях</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2237,6 +2373,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьЗадачиСотрудников</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>AccumulationRegister.ДенежныеСредства</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2265,6 +2405,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьПереходКПанелиОтчетовОсновнойРаздел</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.ШаблоныПечатиОфисныхДокументовПрисоединенныеФайлы</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2282,6 +2426,10 @@
 	</Item>
 	<Item>
 		<Metadata>Catalog.Номенклатура</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьАналогиНоменклатуры</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -2445,6 +2593,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьКалендариСотрудников</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.ГруппыВнешнихПользователей</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2529,8 +2681,20 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьВидеоматериалы</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуПродажи</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.Контрагенты</Metadata>
 		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьУправлениеЗапасами</Metadata>
+		<AutoRecord>Allow</AutoRecord>
 	</Item>
 	<Item>
 		<Metadata>Catalog.ЕдиницыИзмерения</Metadata>
@@ -2585,6 +2749,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьВозвратИзЭксплуатации</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.НастройкиКонтроляДублейКонтрагенты</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2622,6 +2790,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ОснованиеПечатиЗаказПокупателя</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьДокументыПоПродажам</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -2701,6 +2873,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьШаблоныПечатиОфисныхДокументов</Metadata>
+		<AutoRecord>Allow</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.ЗачитыватьАвансыДолгиАвтоматически</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2710,6 +2886,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.КонтролироватьОстаткиПриПроведении</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ОтображатьДокументыПоЗапасам</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -2734,6 +2914,10 @@
 	</Item>
 	<Item>
 		<Metadata>Catalog.ФизическиеЛица</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьОбменСGoogleCalendar</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -2853,6 +3037,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьСобытия</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.ПравилаРасчетаПремийПоЛичнымПродажам</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -2957,11 +3145,19 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ОтображатьПульсБизнеса</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.НаправленияДеятельности</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
 		<Metadata>Document.СписаниеПроданныхПодарочныхСертификатов</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьЗагрузкуЭлектроннойПочты</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -3025,6 +3221,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Constant.ИспользоватьТолькоНовыйРМК</Metadata>
+		<AutoRecord>Allow</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.ИспользоватьСерииНоменклатуры</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -3086,6 +3286,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ИспользоватьУдалениеПомеченныхОбъектов</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Constant.ИспользоватьПодсистемуКомпания</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>

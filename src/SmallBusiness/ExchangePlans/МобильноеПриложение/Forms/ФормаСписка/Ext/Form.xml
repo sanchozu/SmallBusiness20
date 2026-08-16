@@ -12,26 +12,6 @@
 				<CommandName>Form.Command.Подключить</CommandName>
 				<ExtendedTooltip name="ФормаПодключитьРасширеннаяПодсказка" id="31"/>
 			</Button>
-			<ButtonGroup name="ФормаГруппа1" id="34">
-				<Title>
-					<v8:item>
-						<v8:lang>ru</v8:lang>
-						<v8:content>Форма группа 1</v8:content>
-					</v8:item>
-					<v8:item>
-						<v8:lang>uk</v8:lang>
-						<v8:content>Форма група 1</v8:content>
-					</v8:item>
-				</Title>
-				<ExtendedTooltip name="ФормаГруппа1РасширеннаяПодсказка" id="35"/>
-				<ChildItems>
-					<Button name="ФормаОбщаяКомандаМобильноеПриложение" id="39">
-						<Type>CommandBarButton</Type>
-						<CommandName>CommonCommand.МобильноеПриложение</CommandName>
-						<ExtendedTooltip name="ФормаОбщаяКомандаМобильноеПриложениеРасширеннаяПодсказка" id="40"/>
-					</Button>
-				</ChildItems>
-			</ButtonGroup>
 		</ChildItems>
 	</AutoCommandBar>
 	<Events>

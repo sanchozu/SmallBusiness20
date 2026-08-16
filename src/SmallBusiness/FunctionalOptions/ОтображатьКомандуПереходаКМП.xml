@@ -16,9 +16,7 @@
 			<Comment/>
 			<Location>Constant.ОтображатьКомандуПереходаКМП</Location>
 			<PrivilegedGetMode>true</PrivilegedGetMode>
-			<Content>
-				<xr:Object>ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение</xr:Object>
-			</Content>
+			<Content/>
 		</Properties>
 	</FunctionalOption>
 </MetaDataObject>

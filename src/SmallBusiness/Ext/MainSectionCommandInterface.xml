@@ -214,22 +214,22 @@
 				<xr:Common>true</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение">
+		<Command name="0:2165686f-4b46-485c-bd64-7d0a8d0db318">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="CommonCommand.МобильноеПриложение">
+		<Command name="0:d34c9556-db13-4f83-8cc3-5082110bfd57">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="CommonCommand.СтраницаМобильноеПриложениеНаGooglePlay">
+		<Command name="0:06ee3404-8d9a-4307-8a83-9dbe387cf19b">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
 		</Command>
-		<Command name="CommonCommand.СтраницаМобильноеПриложениеНаAppStore">
+		<Command name="0:2107d70f-04ca-482b-8702-c11f9057d359">
 			<Visibility>
 				<xr:Common>false</xr:Common>
 			</Visibility>
@@ -338,19 +338,19 @@
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
-		<Command name="ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение">
+		<Command name="0:2165686f-4b46-485c-bd64-7d0a8d0db318">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
-		<Command name="CommonCommand.МобильноеПриложение">
+		<Command name="0:d34c9556-db13-4f83-8cc3-5082110bfd57">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
-		<Command name="CommonCommand.СтраницаМобильноеПриложениеНаGooglePlay">
+		<Command name="0:06ee3404-8d9a-4307-8a83-9dbe387cf19b">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
-		<Command name="CommonCommand.СтраницаМобильноеПриложениеНаAppStore">
+		<Command name="0:2107d70f-04ca-482b-8702-c11f9057d359">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 			<Placement>Manual</Placement>
 		</Command>
@@ -424,16 +424,16 @@
 		<Command name="CommonCommand.СтраницаПродуктаНаСайте1С">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 		</Command>
-		<Command name="ExchangePlan.МобильноеПриложение.Command.ОткрытьМобильноеПриложение">
+		<Command name="0:2165686f-4b46-485c-bd64-7d0a8d0db318">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 		</Command>
-		<Command name="CommonCommand.МобильноеПриложение">
+		<Command name="0:d34c9556-db13-4f83-8cc3-5082110bfd57">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 		</Command>
-		<Command name="CommonCommand.СтраницаМобильноеПриложениеНаGooglePlay">
+		<Command name="0:06ee3404-8d9a-4307-8a83-9dbe387cf19b">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 		</Command>
-		<Command name="CommonCommand.СтраницаМобильноеПриложениеНаAppStore">
+		<Command name="0:2107d70f-04ca-482b-8702-c11f9057d359">
 			<CommandGroup>CommandGroup.Информация</CommandGroup>
 		</Command>
 		<Command name="DataProcessor.ИнформацияПриЗапуске.Command.ИнформацияПриЗапуске">

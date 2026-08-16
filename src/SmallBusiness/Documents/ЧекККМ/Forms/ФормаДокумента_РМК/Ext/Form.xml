@@ -7587,7 +7587,16 @@
 							<dcsset:appearance>
 								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 									<dcscor:parameter>Текст</dcscor:parameter>
-									<dcscor:value xsi:type="xs:string">Смена закрыта</dcscor:value>
+									<dcscor:value xsi:type="v8:LocalStringType">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Смена закрыта</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Зміна закрита</v8:content>
+										</v8:item>
+									</dcscor:value>
 								</dcscor:item>
 							</dcsset:appearance>
 						</dcsset:item>

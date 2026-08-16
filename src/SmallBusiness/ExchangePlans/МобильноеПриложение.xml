@@ -818,31 +818,6 @@
 			<Form>ФормаСписка</Form>
 			<Form>ФормаУзла</Form>
 			<Form>ФормаПодключения</Form>
-			<Command uuid="2165686f-4b46-485c-bd64-7d0a8d0db318">
-				<Properties>
-					<Name>ОткрытьМобильноеПриложение</Name>
-					<Synonym>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Мобильное приложение</v8:content>
-						</v8:item>
-						<v8:item>
-							<v8:lang>uk</v8:lang>
-							<v8:content>Мобільний додаток</v8:content>
-						</v8:item>
-					</Synonym>
-					<Comment/>
-					<Group>CommandGroup.Информация</Group>
-					<CommandParameterType/>
-					<ParameterUseMode>Single</ParameterUseMode>
-					<ModifiesData>false</ModifiesData>
-					<Representation>Auto</Representation>
-					<ToolTip/>
-					<Picture/>
-					<Shortcut/>
-					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
-				</Properties>
-			</Command>
 		</ChildObjects>
 	</ExchangePlan>
 </MetaDataObject>
