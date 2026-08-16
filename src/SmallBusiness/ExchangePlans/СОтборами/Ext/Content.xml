@@ -1033,6 +1033,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Document.ЕжедневныйОтчет</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Catalog.СчетНаОплатуПрисоединенныеФайлы</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
@@ -1074,6 +1078,10 @@
 	</Item>
 	<Item>
 		<Metadata>InformationRegister.НормыВремениРабот</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Catalog.РабочиеСменыСтруктурныхЕдиниц</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
@@ -1766,6 +1774,10 @@
 	</Item>
 	<Item>
 		<Metadata>Constant.ФункциональнаяОпцияИспользоватьАвтоматическиеСкидкиНаценки</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
+		<Metadata>Document.КассоваяКнига</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>

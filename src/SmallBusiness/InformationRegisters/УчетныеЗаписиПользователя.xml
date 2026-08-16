@@ -266,8 +266,8 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Dimension>
+			<Form>НастройкаУчетныхЗаписейПользователяУНФ</Form>
 			<Form>НастройкаУчетныхЗаписейПользователя</Form>
-			<Form>УдалитьНастройкаУчетныхЗаписейПользователя</Form>
 			<Command uuid="b72a292a-dc3e-4fd9-b2e2-cea5d6ed560e">
 				<Properties>
 					<Name>НастроитьУчетныеЗаписи</Name>

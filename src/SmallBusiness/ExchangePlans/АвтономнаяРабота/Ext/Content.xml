@@ -1029,6 +1029,10 @@
 		<AutoRecord>Deny</AutoRecord>
 	</Item>
 	<Item>
+		<Metadata>Catalog.РабочиеСменыСтруктурныхЕдиниц</Metadata>
+		<AutoRecord>Deny</AutoRecord>
+	</Item>
+	<Item>
 		<Metadata>Constant.РегистрДвиженияДенежныхСредствЗаполнен</Metadata>
 		<AutoRecord>Deny</AutoRecord>
 	</Item>

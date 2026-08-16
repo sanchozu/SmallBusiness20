@@ -115,11 +115,11 @@
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Общая сумма</v8:content>
+									<v8:content>Общая сумма возврата</v8:content>
 								</v8:item>
 								<v8:item>
 									<v8:lang>uk</v8:lang>
-									<v8:content>Загальна сума</v8:content>
+									<v8:content>Загальна сума повернення</v8:content>
 								</v8:item>
 							</Title>
 							<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
@@ -133,11 +133,11 @@
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Общая сумма</v8:content>
+									<v8:content>Общая сумма отгрузки</v8:content>
 								</v8:item>
 								<v8:item>
 									<v8:lang>uk</v8:lang>
-									<v8:content>Загальна сума</v8:content>
+									<v8:content>Загальна сума відвантаження</v8:content>
 								</v8:item>
 							</Title>
 							<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
@@ -227,6 +227,11 @@
 							<OpenButton>true</OpenButton>
 							<ContextMenu name="ДокументОтгрузкиЗаказКонтекстноеМеню" id="108"/>
 							<ExtendedTooltip name="ДокументОтгрузкиЗаказРасширеннаяПодсказка" id="109"/>
+						</InputField>
+						<InputField name="НомерЗаказа" id="197">
+							<DataPath>НомерЗаказа</DataPath>
+							<ContextMenu name="НомерЗаказаКонтекстноеМеню" id="198"/>
+							<ExtendedTooltip name="НомерЗаказаРасширеннаяПодсказка" id="199"/>
 						</InputField>
 						<PictureDecoration name="Декорация1" id="143">
 							<Width>1</Width>

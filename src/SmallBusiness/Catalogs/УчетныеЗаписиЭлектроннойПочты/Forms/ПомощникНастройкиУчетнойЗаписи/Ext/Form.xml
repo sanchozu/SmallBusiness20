@@ -67,6 +67,34 @@
 							<ContextMenu name="НастройкаУчетнойЗаписиЗаголовокКонтекстноеМеню" id="208"/>
 							<ExtendedTooltip name="НастройкаУчетнойЗаписиЗаголовокРасширеннаяПодсказка" id="209"/>
 						</LabelDecoration>
+						<UsualGroup name="ГруппаGmail" id="420">
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаGmailРасширеннаяПодсказка" id="421"/>
+							<ChildItems>
+								<LabelDecoration name="НадписьПодключитьGmail" id="422">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>или подключите</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>або підключіть</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьПодключитьGmailКонтекстноеМеню" id="423"/>
+									<ExtendedTooltip name="НадписьПодключитьGmailРасширеннаяПодсказка" id="424"/>
+								</LabelDecoration>
+								<Button name="ПодключитьGmail" id="425">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПодключитьGmail</CommandName>
+									<ExtendedTooltip name="ПодключитьGmailРасширеннаяПодсказка" id="426"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
 						<UsualGroup name="НеУдалосьПодключитьсяКартинкаИНадпись" id="158">
 							<Title>
 								<v8:item>
@@ -194,7 +222,6 @@
 									<Width>25</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
-									<EditTextUpdate>OnValueChange</EditTextUpdate>
 									<ContextMenu name="АдресЭлектроннойПочтыКонтекстноеМеню" id="45"/>
 									<ExtendedTooltip name="АдресЭлектроннойПочтыРасширеннаяПодсказка" id="46"/>
 									<Events>
@@ -311,7 +338,6 @@
 											<PasswordMode>true</PasswordMode>
 											<ChoiceButton>true</ChoiceButton>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
-											<EditTextUpdate>OnValueChange</EditTextUpdate>
 											<ChoiceButtonPicture>
 												<xr:Ref>CommonPicture.ВводимыеСимволыСкрыты</xr:Ref>
 												<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -2304,6 +2330,35 @@ vasyapupkin@example.com завершена.</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Action>Отмена</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПодключитьGmail" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Gmail</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Gmail</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подключить Gmail в один клик</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підключити Gmail в один клік</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Gmail</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ПодключитьGmail</Action>
+			<Representation>TextPicture</Representation>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
 	</Commands>

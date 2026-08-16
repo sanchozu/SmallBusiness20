@@ -1526,7 +1526,7 @@
 			<c>
 				<c>
 					<f>103</f>
-					<parameter>ФИОВодителя</parameter>
+					<parameter>ФИОПраваВодителя</parameter>
 				</c>
 			</c>
 		</row>
@@ -2121,7 +2121,7 @@
 				<i>19</i>
 				<c>
 					<f>126</f>
-					<parameter>Получил</parameter>
+					<parameter>ФИОДолжностьВодителя</parameter>
 				</c>
 			</c>
 		</row>
@@ -5901,6 +5901,7 @@
 		<font>4</font>
 		<bottomBorder>2</bottomBorder>
 		<width>56</width>
+		<horizontalAlignment>Center</horizontalAlignment>
 		<backColor>style:FieldBackColor</backColor>
 		<fillType>Parameter</fillType>
 	</format>

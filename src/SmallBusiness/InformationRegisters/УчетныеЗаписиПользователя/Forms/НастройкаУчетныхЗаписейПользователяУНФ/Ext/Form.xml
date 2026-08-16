@@ -115,11 +115,11 @@
 			<Title formatted="true">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>&lt;img 0:42125d62-1cca-46ca-abdf-ef45a41bef6a/&gt; Подключить новую учетную запись: &lt;link IMAP&gt;IMAP&lt;/&gt; (любая электронная почта) или &lt;link Gmail&gt;Gmail&lt;/&gt;.</v8:content>
+					<v8:content>&lt;img 0:42125d62-1cca-46ca-abdf-ef45a41bef6a/&gt; Подключить новую учетную запись: &lt;link IMAP&gt;IMAP&lt;/&gt;.</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>uk</v8:lang>
-					<v8:content>&lt;img 0:42125d62-1cca-46ca-abdf-ef45a41bef6a/&gt; Підключити новий обліковий запис: &lt;link IMAP&gt;IMAP&lt;/&gt; (будь-яка електронна пошта) або &lt;link Gmail&gt;Gmail&lt;/&gt;.</v8:content>
+					<v8:content>&lt;img 0:42125d62-1cca-46ca-abdf-ef45a41bef6a/&gt; Підключити новий обліковий запис: &lt;link IMAP&gt;IMAP&lt;/&gt;.</v8:content>
 				</v8:item>
 			</Title>
 			<ContextMenu name="ПодключитьПочтовуюСлужбуКонтекстноеМеню" id="21"/>
@@ -192,14 +192,6 @@
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
-				</Column>
-				<Column name="ЭтоУчетнаяЗаписьGoogle" id="5">
-					<Type>
-						<v8:Type>xs:boolean</v8:Type>
-					</Type>
-				</Column>
-				<Column name="СеансовыеДанные" id="4">
-					<Type/>
 				</Column>
 				<Column name="Комментарий" id="7">
 					<Title>
