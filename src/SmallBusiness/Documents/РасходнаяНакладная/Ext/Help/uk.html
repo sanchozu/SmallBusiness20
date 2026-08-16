@@ -1,0 +1,283 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"><html><head><meta content="text/html;charset=utf-8" http-equiv="content-type"></meta><link rel="stylesheet" type="text/css" href="v8help://service_book/service_style"></link><meta name="GENERATOR" content="MSHTML 11.00.9600.19400"></meta></head><body>
+<h1>Документ "Видаткова накладна"</h1>
+<p class="Usual">Документ призначений для зберігання інформації по відображенню в обліку різних операції по реалізації (відвантаженню) запасів і послуг сторонньому контрагентові.</p>
+<p class="Usual">Залежно від встановленого виду операції за допомогою цього документу може бути зафіксована реалізація (відвантаження) запасів і послуг з різних операцій:</p>
+<ul><li>
+<p class="Usual">Продаж покупцеві,</p>
+</li>
+<li>
+<p class="Usual">Передача на комісію,</p>
+</li>
+<li>
+<p class="Usual">Передача в переробку,</p>
+</li>
+<li>
+<p class="Usual">Передача на відповідальне зберігання,</p>
+</li>
+<li>
+<p class="Usual">Повернення постачальникові,</p>
+</li>
+<li>
+<p class="Usual">Повернення комітенту,</p>
+</li>
+<li>
+<p class="Usual">Повернення з переробки,</p>
+</li>
+<li>
+<p class="Usual">Повернення з відповідального зберігання</p></li></ul><p class="Usual">Необхідно заповнити наступні реквізити:</p>
+<ul style="MARGIN-RIGHT: 0px" dir="ltr"><li>
+<div><strong>Організація.</strong> У цьому реквізиті вказується власна організація, від імені якої оформляється документ. Вибирається з довідника <a href="Catalog.Организации/Help">"Організації"</a>. Реквізит показується на формі, якщо в налаштуваннях параметрів обліку включено ведення обліку по декількох організаціях.</div>
+</li>
+<li>
+<div><strong>Вид операції.</strong> Вказується вид операції документу.</div>
+</li>
+<li><strong>Контрагент.</strong> У цьому реквізиті вказується інформація про контрагента, якому реалізуються (відвантажуються) запаси і послуги. Вибирається з довідника <a href="Catalog.Контрагенты/Help">"Контрагенти"</a>. </li>
+<li>
+<p class="Usual"><strong>Договір.</strong> В даному реквізиті вказується договір контрагента, в рамках якого оформляється документ. Вибирається з довідника <a href="Catalog.ДоговорыКонтрагентов/Help">"Договори контрагентів"</a>.</p>
+</li>
+<li>
+<p class="Usual"><strong>Підстава. </strong>У цьому реквізиті вказується <a href="Document.ПриходнаяНакладная/Help">"Прибуткова накладна"</a> або <a href="Document.СчетНаОплату/Help">"Рахунок на оплату"</a> на підставі яких сформовано цей документ. Реквізит обов'язковий для заповнення тільки для операцій "Повернення постачальникові", "Повернення комітентові" або "Повернення з відповідального зберігання".</p>
+</li>
+<li>
+<p class="Usual"><strong>Замовлення.</strong> У цьому реквізиті вказується замовлення, по якому реалізуються (відвантажуються) запаси і послуги. Вибирається документ <a href="Document.ЗаказПокупателя/Help">"Замовлення покупця"</a>, якщо вид операції документу "Продаж покупцеві", "Передача на комісію" або "Повернення з переробки". Вибирається документ <a href="Document.ЗаказПоставщику/Help">"Замовлення постачальникові"</a>, якщо вид операції документу "Повернення постачальникові", "Повернення комітентові" або "Передача в переробку". Реквізит відображається на формі, якщо в налаштуваннях параметрів обліку включено замовлення в документах відвантаження встановлюється для усього документу. Реквізит не обов'язковий для заповнення. Примітка: якщо вид операції документу "Передача на відповідальне зберігання" або "Повернення з відповідального зберігання", реквізит не відображається на формі.</p>
+</li>
+<li>
+<p class="Usual"><strong>Склад.</strong> Структурна одиниця, з якою списуються запаси. Вибирається з довідника <a href="Catalog.СтруктурныеЕдиницы/Help">"Структурні одиниці"</a> з типом "Склад".</p>
+</li>
+<li>
+<p class="Usual"><strong>Комірка.</strong> У цьому реквізиті вказується комірка структурної одиниці (стелаж, ділянка), з якою списуються запаси. Вибирається з довідника <a href="Catalog.Ячейки/Help">"Комірки"</a>. Реквізит відображається на формі, якщо в налаштуваннях параметрів обліку включено ведення обліку по комірчастих складах.</p></li></ul><p class="Usual">На формі документа розташовано гіперпосилання <a href="CommonForm.ЦеныИВалюта/Help">"Редагувати ціни і валюту"</a>, по якій викликається діалог редагування видів цін, знижок і валюти даного документа.</p>
+<p class="Usual">У підвалі форми можна вказати ручну знижку на документ, відсотком або сумою.</p>
+<ul><li>
+<p class="Usual"><strong>Запаси та послуги.</strong> Ця таблична частина може бути заповнена за допомогою підбору (кнопка <a href="CommonForm.УдалитьФормаПодбора/Help">"Підбір"</a> командній панелі табличної частини) або методом ручного введення. Реквізити табличної частини:</p>
+<ul><li><strong>Номенклатура </strong>- позиція номенклатури, витрата якої відображається цим документом. Вибирається з довідника <a href="Catalog.Номенклатура/Help">"Номенклатура"</a> з типом "Запас" або "Послуга". </li>
+<li>
+<p class="Usual"><strong>Характеристика</strong>- при необхідності в цьому полі вказується характеристика номенклатури. Вибирається з довідника <a href="Catalog.ХарактеристикиНоменклатуры/Help">"Характеристики номенклатури"</a>. Реквізит відображається на формі, якщо в налаштуваннях параметрів обліку включено ведення обліку за характеристиками номенклатури.</p>
+</li>
+<li>
+<p class="Usual"><strong>Партія </strong>- в цьому полі вказується партія номенклатури. Вибирається з довідника "<a href="Catalog.ПартииНоменклатуры/Help">Партії номенклатури"</a>. Реквізит обов'язковий для заповнення, якщо вид операції документу: "Повернення комітентові", "Повернення з переробки" або "Повернення з відповідального зберігання". Реквізит відображається на формі, якщо в налаштуваннях параметрів обліку включено ведення партіонного обліку.</p>
+</li>
+<li>
+<p class="Usual"><strong>Кількість </strong>- кількість номенклатурної позиції, що підлягає реалізації (відвантаженню).</p>
+</li>
+<li>
+<p class="Usual"><strong>З резерву</strong> - кількість запасів які спишуться з резерву при проведенні документу.</p>
+</li>
+<li>
+<p class="Usual"><strong>Можна відвантажити</strong> - кількість доступної до відвантаження номенклатури.</p>
+</li>
+<li>
+<p class="Usual"><strong>Не вистачає</strong>- кількість номенклатури, якої бракує для відвантаження по документу.</p>
+</li>
+<li>
+<p class="Usual"><strong>Зарезервовано (всього)</strong>- зарезервовано номенклатури у рамках замовлення на усіх складах.</p>
+</li>
+<li>
+<p class="Usual"><strong>Вільно (всього)</strong>- кількість вільної номенклатури на усіх складах.</p>
+</li>
+<li>
+<p class="Usual"><strong>Вільно для відвантаження</strong> - вільна кількість номенклатури на складі з колонки "Склад" або з шапки документу.</p>
+</li>
+<li>
+<p class="Usual"><strong>Од.</strong>- одиниця виміру номенклатурної позиції. Вибирається з довідника <a href="Catalog.КлассификаторЕдиницИзмерения/Help">"Класифікатор одиниць виміру"</a> або <a href="Catalog.ЕдиницыИзмерения/Help">"Одиниці виміру"</a>.</p>
+</li>
+<li>
+<p class="Usual"><strong>Ціна</strong>- ціна реалізованої номенклатурної позиції.</p>
+</li>
+<li>
+<p class="Usual"><strong>%Знижки</strong>- відсоток ручної знижки (націнки).</p>
+</li>
+<li>
+<p class="Usual"><strong>% Авт. </strong>- відсоток автоматичної знижки (націнки). Відсоток автоматичної знижки редагується в довіднику <a href="Catalog.АвтоматическиеСкидки/Help">"Види автоматичних знижок і націнок"</a>. Розрахунок автоматичних знижок в документі здійснюється при записі документа і при натисканні кнопки "% Авт." над табличною частиною.</p>
+<p class="Usual"><strong>Сума</strong>- вартість реалізованої номенклатури по цьому рядку.</p>
+</li>
+<li>
+<p class="Usual"><strong>Ставка ПДВ</strong>- ставка податку на додану вартість. Вибирається з довідника <a href="Catalog.СтавкиНДС/Help">"Ставки ПДВ"</a>.</p>
+</li>
+<li>
+<p class="Usual"><strong>Сума ПДВ</strong>- сума податку на додану вартість по цьому рядку.</p>
+</li>
+<li>
+<p class="Usual"><strong>Всього </strong>- поле, що автоматично заповнюється сумарною вартістю запасів і послуг згідно з налаштуваннями цін і валют. Налаштування встановлюються в діалозі, що викликається за гіперпосиланням <a href="CommonForm.ЦеныИВалюта/Help">"Редагувати ціни і валюту"</a>.</p>
+</li>
+<li><strong>Замовлення </strong>- вказується замовлення, по якому реалізуються (відвантажуються) запаси і послуги. Вибирається документ <a href="Document.ЗаказПокупателя/Help">"Замовлення покупця"</a>, якщо вид операції документу "Продаж покупцеві", "Передача на комісію" або "Повернення з переробки". Вибирається документ <a href="Document.ЗаказПоставщику/Help">"Замовлення постачальникові"</a>, якщо вид операції документу "Повернення постачальникові", "Повернення комітентові" або "Передача в переробку". Реквізит відображається на формі, якщо в налаштуваннях параметрів обліку включено <strong>Замовлення в документах відвантаження встановлюється для кожного рядка окремо</strong>. Реквізит не обов'язковий для заповнення. Примітка: якщо вид операції документу "Передача на відповідальне зберігання" або "Повернення з відповідального зберігання", реквізит не відображається на формі. </li>
+<li><strong>Зміст</strong>- представлення запасу в друкарській формі. Щоб реквізит став видимим, необхідно виконати<strong>"Усі дії" - "Змінити форму"</strong> і встановити прапор навпроти реквізиту.</li></ul></li>
+<li><strong>Доставка</strong>. Група реквізитів: 
+<ul><li>
+<p class="Usual"><strong>Послуга</strong>- номенклатура з типом "Послуга", що використовується для відображення доставки в обліку. Обов'язковий реквізит при використанні способу доставки відмінного від "Самовивезення". Вибирається з довідника <a href="Catalog.Номенклатура/Help">"Номенклатура"</a>.</p>
+</li>
+<li>
+<p class="Usual"><strong>Вартість </strong>- вартість доставки замовлення.</p>
+</li>
+<li>
+<p class="Usual"><strong>% ПДВ, сума ПДВ</strong>- данні ПДВ доставки.</p>
+</li>
+<li>
+<p class="Usual"><strong>Об'єм </strong>- загальний обсяг замовлення. Розраховується автоматично за об'ємом елементів з табличної частини "Запаси". Може бути відредагований вручну.</p>
+</li>
+<li>
+<p class="Usual"><strong>Вага</strong>- вага замовлення. Розраховується автоматично по вазі елементів з табличної частини "Запаси". Може бути відредагований вручну.</p></li></ul></li>
+<li>
+<p class="Usual"><strong>Залік передоплати.</strong> Ця таблична частина заповнюється відомостями по заліку авансів від покупця або по заліку авансів постачальникові, якщо документом відображається операція повернення. На формі документу розташовано гіперпосилання <a href="CommonForm.ФормаПодбораАвансовПоставщикам/Help">"Редагувати залік передоплати"</a>, по якій викликається діалог редагування табличної частини "Залік передоплати". Реквізити табличної частини:</p>
+<ul><li>
+<p class="Usual"><strong>Документ</strong>- документ надходження авансів: <a href="Document.РасходСоСчета/Help">"Витрата з рахунку"</a>, <a href="Document.РасходИзКассы/Help">"Витрата з каси"</a>, <a href="Document.ПоступлениеВКассу/Help">"Надходження в касу"</a>, <a href="Document.ПоступлениеНаСчет/Help">"Надходження на рахунок"</a>. </p>
+</li>
+<li>
+<p class="Usual"><strong>Сума розрахунків</strong>- сума у валюті договору.</p>
+</li>
+<li>
+<p class="Usual"><strong>Курс</strong>- курс перерахунку у валюту документу.</p>
+</li>
+<li>
+<p class="Usual"><strong>Кратність</strong>- кратність перерахунку у валюту документу.</p>
+</li>
+<li>
+<p class="Usual"><strong>Сума платежу</strong>- вказується у валюті документу.</p></li></ul></li>
+<li>
+<p class="Usual"><strong>Додаткова інформація.</strong> Група реквізитів:</p>
+<ul><li>
+<p class="Usual"><strong>Підрозділ </strong>- інформація про підрозділ-виконавця. Вибирається з довідника <a href="Catalog.СтруктурныеЕдиницы/Help">"Структурні одиниці"</a> з типом "Адміністративно-управлінський підрозділ" або "Виробництво".</p>
+<div></div>
+</li>
+<li>
+<p class="Usual"><strong>Відповідальний</strong>- інформація про співробітника, відповідального за введення поточного документу. Вибирається з довідника <a href="Catalog.Сотрудники/Help">"Співробітники"</a>. Реквізит необов'язковий для заповнення.</p>
+</li>
+<li>
+<p class="Usual"><strong>Реквізити друку</strong> - додаткові відомості, які використовуються при заповненні друкарських форм.</p></li></ul></li></ul><p class="Usual"><br></p>
+<p class="Usual"><b>Приклад режиму "Залишки і резерви":</b></p>
+<p class="Usual"><b><br></b></p>
+<table style="OVERFLOW: visible; FONT-SIZE: 8pt; FONT-FAMILY: Arial; VERTICAL-ALIGN: bottom; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: fixed; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 2px; PADDING-RIGHT: 0px" cellspacing="0"><tbody style="FONT-SIZE: 8pt; MARGIN: 0px"><tr style="DISPLAY: none"></tr></tbody><colgroup><col width="271"></col><col width="111"></col><col width="39"></col><col width="167"></col><col width="122"></col><col width="170"></col><col width="70"></col><col width="122"></col><col width="123"></col><col width="153"></col><col width="106"></col><col width="206"></col><col width="123"></col></colgroup><tbody><tr style="HEIGHT: 43px"><td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Номенклатура</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Кількість</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Од.</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(255,232,179)">Можна відвантажити</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(255,232,179)">Не вистачає</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Склад</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Комірка</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Залишок в комірці</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Вільно для відвантаження</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Зарезервовано</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">З резерву</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Зарезервовано (всього)</td>
+<td style="FONT-SIZE: 10pt; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(77,77,77); BORDER-LEFT: rgb(160,160,160) 1px solid; BACKGROUND-COLOR: rgb(242,242,242)">Вільно (всього)</td></tr><tr style="HEIGHT: 17px"><td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Варильна панель</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">151,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">шт</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,165,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">136,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,165,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">15,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Господарські товари</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,165,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">33,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">126,000</span></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">15,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">10,000</span></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">20,000</span></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">132,000</span></td></tr><tr style="HEIGHT: 17px"><td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Варильна панель</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">19,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">шт</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,165,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">6,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,165,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">13,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Склад матеріалів</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">6,000</span></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">5,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">20,000</span></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">132,000</span></td></tr><tr style="HEIGHT: 17px"><td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Відро з віджимом </span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">шт</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(0,128,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(0,128,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">0</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Господарські товари</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="FONT-SIZE: 8pt; TEXT-DECORATION: underline; BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td></tr><tr style="HEIGHT: 17px"><td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Антифриз-40 10л (зелений)</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">шт</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,0,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">0</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(255,0,0); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">1,000</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"><span style="MAX-WIDTH: 0px; WHITE-SPACE: nowrap">Склад матеріалів</span></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"></td>
+<td style="BORDER-TOP: rgb(160,160,160) 1px solid; BORDER-RIGHT: rgb(160,160,160) 1px solid; VERTICAL-ALIGN: top; BORDER-BOTTOM: rgb(160,160,160) 1px solid; COLOR: rgb(51,51,51); TEXT-ALIGN: right; BORDER-LEFT: rgb(160,160,160) 1px solid"><br></td></tr></tbody></table><blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li><strong>Кольорова індикація колонок:</strong></li></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>Зарезервовано:</li></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Помаранчевий </b>- можна відвантажити повний об'єм, але використаний не весь резерв.</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>Залишок в комірці:</li></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Помаранчевий </b>- можна відвантажити повний об'єм у рамках структурної одиниці, але залишку в комірці не вистачає.</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>Можна відвантажити:</li></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Зелений</b>- доступно до відвантаження в повному об'ємі</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Помаранчевий</b>- доступно до відвантаження частково.</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Червоний</b>- не доступно до відвантаження.</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>Не вистачає:</li></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Зелений </b>- номенклатура доступна до відвантаження повністю.</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Помаранчевий </b>- номенклатура доступна до відвантаження частково.</p></blockquote></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<p class="Usual"><b>Червоний</b>- номенклатура не доступна до відвантаження.</p></blockquote></blockquote></blockquote>
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li><strong>Розшифровки гіперпосилань:</strong></li></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>
+<p class="Usual">Зарезервовано - відображає резерви по поточній структурній одиниці.</p></li></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>
+<p class="Usual">Зарезервовано (всього) - відображає резерви по усіх структурних одиницях.</p></li></blockquote></blockquote>
+<blockquote style="BORDER-TOP: medium none; BORDER-RIGHT: medium none; BORDER-BOTTOM: medium none; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MARGIN: 0px 0px 0px 40px; BORDER-LEFT: medium none; PADDING-RIGHT: 0px">
+<blockquote style="MARGIN-RIGHT: 0px" dir="ltr">
+<li>
+<p class="Usual">Вільно (всього) - відображає вільний (не зарезервований) залишок по усіх структурних одиницях.</p>
+<p class="Usual"><br></p></li></blockquote></blockquote>
+<p class="Usual"><span style="font-size: 13.4399995803833px; font-weight: bold;">Мінімальні ціни</span></p>
+<div><font size="2"><b><br></b></font></div><blockquote style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">При включенні опції "Мінімальні ціни продажів" та налаштування мінімальних цін (Розділ "Продажі" -&gt; "Ще більше можливостей") в табличній частині колір тексту поля ціна буде змінений на червоний, якщо значення ціни стане менше ніж мінімальна.</blockquote><blockquote style="margin: 0px 0px 0px 40px; border: none; padding: 0px;">Мінімальні ціни продажів підбиратимуться за складом або загальні якщо склад не вказаний.</blockquote>
+<p class="Usual"><br></p>
+<p class="Usual">Документ "Видаткова накладна" може бути введена на підставі документів:</p>
+<ul><li>
+<div><a href="Document.ПриходнаяНакладная/Help">"Прибуткова накладна"</a>,</div>
+</li>
+<li>
+<div><a href="Document.СчетНаОплату/Help">"Рахунок на оплату"</a>,</div>
+</li>
+<li>
+<div><a href="Document.ЗаказПокупателя/Help">"Замовлення покупця"</a>,</div>
+</li>
+<li>
+<div><a href="Document.ЗаказПоставщику/Help">"Замовлення постачальникові"</a>.</div></li></ul></body></html>

@@ -1,0 +1,6 @@
+﻿<Items Description="Начальное заполнение справочника Бланки договоров" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ДоговорАренды" Name="Договор аренды" NameUkr="Договір оренди"/>
+	<Item PredefinedName="ДоговорКуплиПродажи" Name="Договор купли-продажи" NameUkr="Договір купівлі-продажу"/>
+	<Item PredefinedName="ДоговорОказанияУслуг" Name="Договор оказания услуг" NameUkr="Договір надання послуг"/>
+	<Item PredefinedName="ДоговорПоставки" Name="Договор поставки" NameUkr="Договір поставки"/>
+</Items>

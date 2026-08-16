@@ -1,0 +1,54 @@
+﻿<Items Description="Начальное заполнение справочника Виды контактной информации" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="СправочникКонтактныеЛица" Name="Контактная информация справочника &quot;Контактные лица&quot;" NameUkr="Контактна інформація довідника &quot;Контактні особи&quot;"/>
+	<Item PredefinedName="EmailКонтактногоЛица" Name="E-mail" NameUkr="E-mail"/>
+	<Item PredefinedName="SkypeКонтактногоЛица" Name="Skype" NameUkr="Skype"/>
+	<Item PredefinedName="МессенджерКонтактногоЛица" Name="Мессенджер" NameUkr="Месенджер"/>
+	<Item PredefinedName="СоциальнаяСетьКонтактногоЛица" Name="Социальная сеть" NameUkr="Соціальна мережа"/>
+	<Item PredefinedName="ТелефонКонтактногоЛица" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="СправочникКонтрагенты" Name="Контактная информация справочника &quot;Контрагенты&quot;" NameUkr="Контактна інформація довідника &quot;Контрагенти&quot;"/>
+	<Item PredefinedName="EmailКонтрагента" Name="E-mail" NameUkr="E-mail"/>
+	<Item PredefinedName="SkypeКонтрагента" Name="Skype" NameUkr="Skype"/>
+	<Item PredefinedName="АдресДоставкиКонтрагента" Name="Доставка" NameUkr="Доставка"/>
+	<Item PredefinedName="ДругаяИнформацияКонтрагента" Name="Другое" NameUkr="Інше"/>
+	<Item PredefinedName="ПочтовыйАдресКонтрагента" Name="Почтовый адрес" NameUkr="Поштова адреса"/>
+	<Item PredefinedName="ВебСайтКонтрагента" Name="Сайт" NameUkr="Сайт"/>
+	<Item PredefinedName="ТелефонКонтрагента" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="ФаксКонтрагента" Name="Факс" NameUkr="Факс"/>
+	<Item PredefinedName="ФактАдресКонтрагента" Name="Факт. адрес" NameUkr="Факт. адреса"/>
+	<Item PredefinedName="ЮрАдресКонтрагента" Name="Юр. адрес" NameUkr="Юр. адреса"/>
+	<Item PredefinedName="СправочникОрганизации" Name="Контактная информация справочника &quot;Организации&quot;" NameUkr="Контактна інформація довідника &quot;Організації&quot;"/>
+	<Item PredefinedName="EmailОрганизации" Name="E-mail" NameUkr="E-mail"/>
+	<Item PredefinedName="ДругаяИнформацияОрганизации" Name="Другое" NameUkr="Інше"/>
+	<Item PredefinedName="ПочтовыйАдресОрганизации" Name="Почтовый адрес" NameUkr="Поштова адреса"/>
+	<Item PredefinedName="ТелефонОрганизации" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="ФаксОрганизации" Name="Факс" NameUkr="Факс"/>
+	<Item PredefinedName="ФактАдресОрганизации" Name="Факт. адрес" NameUkr="Факт. адреса"/>
+	<Item PredefinedName="ЮрАдресОрганизации" Name="Юр. адрес" NameUkr="Юр. адреса"/>
+	<Item PredefinedName="СправочникПользователи" Name="Контактная информация справочника &quot;Пользователи&quot;" NameUkr="Контактна інформація довідника &quot;Користувачі&quot;"/>
+	<Item PredefinedName="EmailПользователя" Name="E-mail" NameUkr="E-mail"/>
+	<Item PredefinedName="СайтПользователя" Name="Сайт" NameUkr="Сайт"/>
+	<Item PredefinedName="ТелефонПользователя" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="СправочникФизическиеЛица" Name="Контактная информация справочника &quot;Физические лица&quot;" NameUkr="Контактна інформація довідника &quot;Фізичні особи&quot;"/>
+	<Item PredefinedName="EmailФизическиеЛица" Name="E-mail" NameUkr="E-mail"/>
+	<Item PredefinedName="АдресФизЛицаЗаПределамиУкраины" Name="Адрес за пределами Украины" NameUkr="Адреса за межами України"/>
+	<Item PredefinedName="АдресДляИнформированияФизЛица" Name="Для информирования" NameUkr="Для інформування"/>
+	<Item PredefinedName="ДругаяИнформацияФизЛица" Name="Другое" NameUkr="Інше"/>
+	<Item PredefinedName="АдресФизЛицаПоПрописке" Name="По прописке" NameUkr="За пропискою"/>
+	<Item PredefinedName="АдресПроживанияФизЛица" Name="Проживание" NameUkr="Проживання"/>
+	<Item PredefinedName="ТелефонФизЛица" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="СправочникСтруктурныеЕдиницы" Name="Контактная информация справочника &quot;Структурные единицы&quot;" NameUkr="Контактна інформація довідника &quot;Структурні одиниці&quot;"/>
+	<Item PredefinedName="ТелефонСтруктурнойЕдиницы" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="ФактАдресСтруктурнойЕдиницы" Name="Факт. адрес" NameUkr="Факт. адреса"/>
+	<Item PredefinedName="СправочникЛиды" Name="Контактная информация справочника &quot;Лиды&quot;" NameUkr="Контактна інформація довідника &quot;Ліди&quot;"/>
+	<Item PredefinedName="EmailКомпанииЛида" Name="Email" NameUkr="Email"/>
+	<Item PredefinedName="SkypeКомпанииЛида" Name="Skype" NameUkr="Skype"/>
+	<Item PredefinedName="ДругаяИнформацияКомпанииЛида" Name="Другое" NameUkr="Інше"/>
+	<Item PredefinedName="ФактАдресКомпанииЛида" Name="Факт. адрес" NameUkr="Факт. адреса"/>
+	<Item PredefinedName="ЮрАдресКомпанииЛида" Name="Юр. адрес" NameUkr="Юр. адреса"/>
+	<Item PredefinedName="ТелефонКомпанииЛида" Name="Телефон" NameUkr="Телефон"/>
+	<Item PredefinedName="СправочникКонтактыЛидов" Name="Контактная информация справочника &quot;Контакты лидов&quot;" NameUkr="Контактна інформація довідника &quot;Контакти лідів&quot;"/>
+	<Item PredefinedName="МессенджерКонтактаЛида" Name="Мессенджер" NameUkr="Месенджер"/>
+	<Item PredefinedName="СоциальнаяСетьКонтактаЛида" Name="Социальная сеть" NameUkr="Соціальна мережа"/>
+	<Item PredefinedName="СправочникПунктыВыдачиЗаказа" Name="Контактная информация справочника &quot;Пункты выдачи заказа&quot;" NameUkr="Контактна інформація довідника &quot;Пункти видачі замовлення&quot;"/>
+	<Item PredefinedName="АдресПунктаВыдачиЗаказа" Name="Адрес" NameUkr="Адреса"/>
+</Items>

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Subsystem uuid="cdaf6915-b36d-42c6-addf-2666a8258d69">
+		<Properties>
+			<Name>Синхронизация</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Синхронизация</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Синхронізація</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<IncludeHelpInContents>true</IncludeHelpInContents>
+			<IncludeInCommandInterface>false</IncludeInCommandInterface>
+			<UseOneCommand>false</UseOneCommand>
+			<Explanation/>
+			<Picture/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">be3c5a91-1aac-4d62-9ac9-44ea95e56033</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">41f17f6c-074a-404e-9734-99f0651aee30</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">e9e1faa0-fac4-4eac-a373-42d6f831d8b9</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">beb0b5f0-4a82-429b-bbef-9da6b3e1b0cb</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">3d82f003-bd5c-4fc5-8990-9a4c54ec850e</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">2a6100bb-17ee-4467-840f-928c61b90670</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">f2a063e5-83c4-4e3e-a833-e5a459b0a93d</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">c08eec75-3fab-49ec-a7dc-b3d7b66f1baa</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">f1f909d9-ff90-45ca-86ca-76553792c71d</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">4a1b523c-f4e1-4d6f-bd37-ddcd3a651634</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">205552c9-66c9-4c8c-8fa8-917b841bf4af</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">24f4c13e-0adc-4ca2-aa47-cd4642c16b20</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">f3bd760b-d44b-4c23-ab8d-97e42cd7b8b4</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">2b9fd77b-927d-42f5-95f5-4f3fce2d8982</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">c92818dc-3b57-4765-a874-ad5eeec0bed7</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">3d4ef4c3-6f87-470c-a858-1d4e5b22a641</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d7d49ea8-1ed9-4ada-ad28-014ccfa01a94</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">49edfe85-cbd4-413e-a342-f08e328c19fc</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">b12c2d24-1460-4cce-a24a-0e40cf7684cd</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">33ab8fee-65ca-42c8-9d57-5a09aa6f5e11</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">10c9f369-7005-4fe8-a126-798a4a94d5c4</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">eefb11dc-0b82-449f-bcc9-c7c7f1d93ab9</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">969a8c0b-aa08-4f8b-b4b2-75343d945b3f</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d9c4a47e-624b-4f8b-868b-714f5f2276fb</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">aec347a8-d8f9-4f93-9d76-54102454535a</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">14975d6d-ef2f-4371-bd39-95437f8c0f9e</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">9c8fea36-8fa4-40fd-af44-ed2c1c12cb26</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">4185d3ae-d865-4d5f-b14b-002a7d1362c9</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d98ba904-ee22-4800-9359-4e1ed2cf2cad</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">c8f0dbe6-47ad-4e15-9e10-0e481f8d2bd4</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">5703d7d1-aab9-4a85-ac7f-0bbc350a0706</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">9a752b58-65fe-44f6-83b9-485c089c4609</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">f28c57de-2e60-4c0d-83aa-f335a48e6346</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">1e6a5c48-f2d2-4778-90f0-6e02693d137e</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects/>
+	</Subsystem>
+</MetaDataObject>

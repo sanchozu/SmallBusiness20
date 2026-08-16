@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Выбор оператора и настройка интеграции</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uk</v8:lang>
+			<v8:content>Вибір оператора і налаштування інтеграції</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ДоступныеАТС" id="434">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступные АТС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Доступні АТС</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<VerticalSpacing>Double</VerticalSpacing>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ДоступныеАТСРасширеннаяПодсказка" id="435"/>
+			<ChildItems>
+				<UsualGroup name="ДоступныеАТС_5" id="407">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доступные АТС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Доступні АТС</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<HorizontalSpacing>Double</HorizontalSpacing>
+					<Behavior>Usual</Behavior>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ДоступныеАТС_5РасширеннаяПодсказка" id="408"/>
+					<ChildItems>
+						<UsualGroup name="МобильнаяТелефония" id="20">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Мобильная телефония</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Мобільна телефонія</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<VerticalSpacing>None</VerticalSpacing>
+							<HorizontalAlign>Center</HorizontalAlign>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="МобильнаяТелефонияРасширеннаяПодсказка" id="21"/>
+							<ChildItems>
+								<PictureDecoration name="МобильнаяТелефонияЛого" id="34">
+									<Width>13</Width>
+									<Height>3</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Мобильная телефония лого</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Мобільна телефонія лого</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<PictureSize>AutoSize</PictureSize>
+									<Picture>
+										<xr:Ref>CommonPicture.МобильнаяТелефония</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="МобильнаяТелефонияЛогоКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="МобильнаяТелефонияЛогоРасширеннаяПодсказка" id="36"/>
+									<Events>
+										<Event name="Click">МобильнаяТелефонияЛогоНажатие</Event>
+									</Events>
+								</PictureDecoration>
+								<UsualGroup name="МобильнаяТелефонияИспользовать" id="489">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Включение</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Включення</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<VerticalSpacing>None</VerticalSpacing>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="МобильнаяТелефонияИспользоватьРасширеннаяПодсказка" id="490"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьМобильнаяТелефония" id="49">
+											<DataPath>ИспользоватьМобильнаяТелефония</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьМобильнаяТелефонияКонтекстноеМеню" id="50"/>
+											<ExtendedTooltip name="ИспользоватьМобильнаяТелефонияРасширеннаяПодсказка" id="51"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьМобильнаяТелефонияПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<LabelDecoration name="МобильнаяТелефонияСсылка" id="103">
+											<Width>16</Width>
+											<Height>1</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Мобильная телефония</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Мобільна телефонія</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<HorizontalAlign>Center</HorizontalAlign>
+											<ContextMenu name="МобильнаяТелефонияСсылкаКонтекстноеМеню" id="104"/>
+											<ExtendedTooltip name="МобильнаяТелефонияСсылкаРасширеннаяПодсказка" id="105"/>
+											<Events>
+												<Event name="Click">МобильнаяТелефонияСсылкаНажатие</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="МобильнаяТелефонияВажно" id="491">
+											<Width>16</Width>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>&lt;color #FF0000&gt;Важно!&lt;/&gt; Необходимо использовать мобильный клиент опубликованный в маркетах.</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>&lt;color #FF0000&gt;Важливо!&lt;/&gt; Необхідно використовувати мобільний клієнт, опублікований у маркетах.</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Center</HorizontalAlign>
+											<ContextMenu name="МобильнаяТелефонияВажноКонтекстноеМеню" id="492"/>
+											<ExtendedTooltip name="МобильнаяТелефонияВажноРасширеннаяПодсказка" id="493"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<LabelDecoration name="ДекорацияОтступ" id="3">
+			<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="5"/>
+		</LabelDecoration>
+		<UsualGroup name="ОбработкаЗвонков" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработка звонков</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Обробка дзвінків</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ShowLeftMargin>false</ShowLeftMargin>
+			<ExtendedTooltip name="ОбработкаЗвонковРасширеннаяПодсказка" id="11"/>
+			<ChildItems>
+				<CheckBoxField name="АвтоматическаяОбработкаЗвонков" id="187">
+					<DataPath>АвтоматическаяОбработкаЗвонков</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начиная с платформы 8.3.11 открытие карточки клиента и другие действия* будут обрабатываться программой автоматически при поступлении входящего звонка.
+
+* см. настройку "Действия при входящем звонке"</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Починаючи з платформи 8.3.11 відкриття картки клієнта та інші дії * будуть оброблятися програмою автоматично при надходженні вхідного дзвінка.
+
+*див. налаштування "Дії при вхідному дзвінку"</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="АвтоматическаяОбработкаЗвонковКонтекстноеМеню" id="188"/>
+					<ExtendedTooltip name="АвтоматическаяОбработкаЗвонковРасширеннаяПодсказка" id="189"/>
+				</CheckBoxField>
+				<LabelDecoration name="ОткрытьСписокНеобрабатываемыеТелефонныеНомера" id="243">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Необрабатываемые телефонные номера</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Необроблювані телефонні номери</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="ОткрытьСписокНеобрабатываемыеТелефонныеНомераКонтекстноеМеню" id="244"/>
+					<ExtendedTooltip name="ОткрытьСписокНеобрабатываемыеТелефонныеНомераРасширеннаяПодсказка" id="245"/>
+					<Events>
+						<Event name="Click">ОткрытьСписокНеобрабатываемыеТелефонныеНомераНажатие</Event>
+					</Events>
+				</LabelDecoration>
+				<UsualGroup name="ДействияПриВходящемЗвонке" id="133">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Действия при входящем звонке</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дії при вхідному дзвінку</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>style:ButtonTextColor</TitleTextColor>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ДействияПриВходящемЗвонкеРасширеннаяПодсказка" id="134"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДействиеВходящийЗвонокИзвестногоАбонента" id="135">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Действие при входящем звонке от известного абонента</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Дія при вхідному дзвінку від відомого абонента</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДействиеВходящийЗвонокИзвестногоАбонентаРасширеннаяПодсказка" id="136"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияОтступ1" id="161">
+									<Width>1</Width>
+									<ContextMenu name="ДекорацияОтступ1КонтекстноеМеню" id="162"/>
+									<ExtendedTooltip name="ДекорацияОтступ1РасширеннаяПодсказка" id="163"/>
+								</LabelDecoration>
+								<InputField name="ДействиеВходящийЗвонокИзвестногоАбонента" id="170">
+									<DataPath>ДействиеВходящийЗвонокИзвестногоАбонента</DataPath>
+									<TitleLocation>Top</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройка определяет поведение программы при обработке звонка (F8) от абонента, которого удалось найти в программе по номеру телефона.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Налаштування визначає поведінку програми при обробці дзвінка (F8) від абонента, якого вдалося знайти в програмі за номером телефону.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<DropListButton>true</DropListButton>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ContextMenu name="ДействиеВходящийЗвонокИзвестногоАбонентаКонтекстноеМеню" id="171"/>
+									<ExtendedTooltip name="ДействиеВходящийЗвонокИзвестногоАбонентаРасширеннаяПодсказка" id="172"/>
+									<Events>
+										<Event name="OnChange">ДействиеВходящийЗвонокИзвестногоАбонентаПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДействиеВходящийЗвонокНеизвестногоАбонента" id="143">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Действие при входящем звонке от неизвестного абонента</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Дія при вхідному дзвінку від невідомого абонента</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДействиеВходящийЗвонокНеизвестногоАбонентаРасширеннаяПодсказка" id="144"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияОтступ2" id="164">
+									<Width>1</Width>
+									<ContextMenu name="ДекорацияОтступ2КонтекстноеМеню" id="165"/>
+									<ExtendedTooltip name="ДекорацияОтступ2РасширеннаяПодсказка" id="166"/>
+								</LabelDecoration>
+								<InputField name="ДействиеВходящийЗвонокНеизвестногоАбонента" id="173">
+									<DataPath>ДействиеВходящийЗвонокНеизвестногоАбонента</DataPath>
+									<TitleLocation>Top</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройка определяет поведение программы при обработке звонка (F8) от абонента, найти которого в программе не удалось.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Налаштування визначає поведінку програми при обробці дзвінка (F8) від абонента, знайти якого в програмі не вдалося.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<DropListButton>true</DropListButton>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ContextMenu name="ДействиеВходящийЗвонокНеизвестногоАбонентаКонтекстноеМеню" id="174"/>
+									<ExtendedTooltip name="ДействиеВходящийЗвонокНеизвестногоАбонентаРасширеннаяПодсказка" id="175"/>
+									<Events>
+										<Event name="OnChange">ДействиеВходящийЗвонокНеизвестногоАбонентаПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ДействияПриИсходящемЗвонке" id="151">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Действия при исходящем звонке</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дії при вихідному дзвінку</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>style:ButtonTextColor</TitleTextColor>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ДействияПриИсходящемЗвонкеРасширеннаяПодсказка" id="152"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияОтступ3" id="167">
+							<Width>1</Width>
+							<ContextMenu name="ДекорацияОтступ3КонтекстноеМеню" id="168"/>
+							<ExtendedTooltip name="ДекорацияОтступ3РасширеннаяПодсказка" id="169"/>
+						</LabelDecoration>
+						<InputField name="ДействиеИсходящийЗвонок" id="176">
+							<DataPath>ДействиеИсходящийЗвонок</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройка определяет поведение программы при обработке исходящего звонка НЕ из карточки события</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Налаштування визначає поведінку програми при обробці вихідного дзвінка НЕ з картки події</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<DropListButton>true</DropListButton>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ContextMenu name="ДействиеИсходящийЗвонокКонтекстноеМеню" id="177"/>
+							<ExtendedTooltip name="ДействиеИсходящийЗвонокРасширеннаяПодсказка" id="178"/>
+							<Events>
+								<Event name="OnChange">ДействиеИсходящийЗвонокПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.НастройкаПрограммы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ИспользоватьМобильнаяТелефония" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать мобильную телефонию</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Використовувати мобільну телефонію</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользуемаяАТС" id="8">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДействиеВходящийЗвонокИзвестногоАбонента" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>от известного абонента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>від відомого абонента</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДействиеВходящийЗвонокНеизвестногоАбонента" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>от неизвестного абонента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>від невідомого абонента</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДействиеИсходящийЗвонок" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Действие исходящий звонок</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Дія вихідний дзвінок</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АвтоматическаяОбработкаЗвонков" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Автоматическая обработка звонков</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Автоматична обробка дзвінків</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПользователиТелефонии" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пользователи телефонии</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Користувачі телефонії</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

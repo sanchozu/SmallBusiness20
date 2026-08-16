@@ -1,0 +1,6 @@
+﻿<Items Description="Начальное заполнение справочника Этапы ремонта" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ВРаботе" Name="В работе" NameUkr="В роботі"/>
+	<Item PredefinedName="ВыданПокупателю" Name="Выдан покупателю" NameUkr="Виданий покупцеві"/>
+	<Item PredefinedName="РемонтВыполнен" Name="К выдаче" NameUkr="До видачі"/>
+	<Item PredefinedName="ПринятВРемонт" Name="Принят в ремонт" NameUkr="Прийнято в ремонт"/>
+</Items>

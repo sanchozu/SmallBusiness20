@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.16">
+	<Item id="cc80e2f7-253a-4c63-b295-b466580352ba">
+		<Name>ПерваяГруппа</Name>
+		<Code>000000001</Code>
+		<Description>1 группа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1614a1b0-2635-47fe-9b88-4bd41531530a">
+		<Name>ВтораяГруппа</Name>
+		<Code>000000002</Code>
+		<Description>2 группа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="83caca8a-31f2-48db-afb6-018b59b5530c">
+		<Name>ТретьяГруппа</Name>
+		<Code>000000003</Code>
+		<Description>3 группа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="d0ac5636-5b16-4d2b-b69e-6e8b9905d8a4">
+		<Name>ЧетвертаяГруппа</Name>
+		<Code>000000004</Code>
+		<Description>4 группа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="e42b4cd2-1158-4bbb-ba4f-ad32bca18587">
+		<Name>ПятаяГруппа</Name>
+		<Code>000000005</Code>
+		<Description>5 группа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="eccddf15-6a1e-4ba4-acba-951b802f0a1d">
+		<Name>ШестаяГруппа</Name>
+		<Code>000000006</Code>
+		<Description>6 группа</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="9c62a807-9509-4f82-824d-e08a5c8843bd">
+		<Name>ТретьяГруппаОсобая</Name>
+		<Code>000000007</Code>
+		<Description>3 группа (2%)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

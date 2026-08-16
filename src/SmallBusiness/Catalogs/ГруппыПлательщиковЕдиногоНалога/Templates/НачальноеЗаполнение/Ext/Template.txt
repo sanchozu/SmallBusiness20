@@ -1,0 +1,9 @@
+﻿<Items Description="Начальное заполнение справочника Группы плательщиков единого налога" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ПерваяГруппа" Name="1 группа" NameUkr="1 група"/>
+	<Item PredefinedName="ВтораяГруппа" Name="2 группа" NameUkr="2 група"/>
+	<Item PredefinedName="ТретьяГруппа" Name="3 группа" NameUkr="3 група"/>
+	<Item PredefinedName="ТретьяГруппаОсобая" Name="3 группа (2%)" NameUkr="3 група (2%)"/>
+	<Item PredefinedName="ЧетвертаяГруппа" Name="4 группа" NameUkr="4 група"/>
+	<Item PredefinedName="ПятаяГруппа" Name="5 группа" NameUkr="5 група"/>
+	<Item PredefinedName="ШестаяГруппа" Name="6 группа" NameUkr="6 група"/>
+</Items>

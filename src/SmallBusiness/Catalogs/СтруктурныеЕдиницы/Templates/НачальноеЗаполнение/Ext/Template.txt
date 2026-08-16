@@ -1,0 +1,4 @@
+﻿<Items Description="Начальное заполнение справочника Структурные единицы" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ОсновноеПодразделение" Name="Основное подразделение" NameUkr="Основний підрозділ"/>
+	<Item PredefinedName="ОсновнойСклад" Name="Основной склад" NameUkr="Основний склад"/>
+</Items>

@@ -1,0 +1,4 @@
+﻿<Items Description="Начальное заполнение справочника Направления деятельности" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ОсновноеНаправление" Name="Основное направление" NameUkr="Основний напрямок"/>
+	<Item PredefinedName="Прочее" Name="Прочее" NameUkr="Інше"/>
+</Items>

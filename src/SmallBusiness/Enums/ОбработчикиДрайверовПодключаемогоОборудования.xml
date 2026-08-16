@@ -1,0 +1,1269 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Enum uuid="a332ead0-386e-4cfa-ba70-a56a66e9d098">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ОбработчикиДрайверовПодключаемогоОборудования" category="Ref">
+				<xr:TypeId>13ca54dc-661e-4d33-87e6-379ab1bb2795</xr:TypeId>
+				<xr:ValueId>22deeab2-3e23-4216-9c60-9a6c494c48a0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ОбработчикиДрайверовПодключаемогоОборудования" category="Manager">
+				<xr:TypeId>7242cda7-90ea-4bbb-9ac4-6ec71e0db66b</xr:TypeId>
+				<xr:ValueId>ee48b23b-8e4a-483d-a67e-ba7a948b30da</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ОбработчикиДрайверовПодключаемогоОборудования" category="List">
+				<xr:TypeId>9fa4c828-ad08-4797-af64-850d29346285</xr:TypeId>
+				<xr:ValueId>9a74034a-2fca-45e2-8c75-114e6f9728a9</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ОбработчикиДрайверовПодключаемогоОборудования</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработчики драйверов подключаемого оборудования</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Обробники драйверів торгового обладнання</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<StandardAttributes>
+				<xr:StandardAttribute name="Order">
+					<xr:LinkByType/>
+					<xr:FillChecking>DontCheck</xr:FillChecking>
+					<xr:MultiLine>false</xr:MultiLine>
+					<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+					<xr:CreateOnInput>Auto</xr:CreateOnInput>
+					<xr:MaxValue xsi:nil="true"/>
+					<xr:ToolTip/>
+					<xr:ExtendedEdit>false</xr:ExtendedEdit>
+					<xr:Format/>
+					<xr:ChoiceForm/>
+					<xr:QuickChoice>Auto</xr:QuickChoice>
+					<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+					<xr:EditFormat/>
+					<xr:PasswordMode>false</xr:PasswordMode>
+					<xr:DataHistory>Use</xr:DataHistory>
+					<xr:MarkNegatives>false</xr:MarkNegatives>
+					<xr:MinValue xsi:nil="true"/>
+					<xr:Synonym/>
+					<xr:Comment/>
+					<xr:FullTextSearch>Use</xr:FullTextSearch>
+					<xr:ChoiceParameterLinks/>
+					<xr:FillValue xsi:nil="true"/>
+					<xr:Mask/>
+					<xr:ChoiceParameters/>
+				</xr:StandardAttribute>
+				<xr:StandardAttribute name="Ref">
+					<xr:LinkByType/>
+					<xr:FillChecking>DontCheck</xr:FillChecking>
+					<xr:MultiLine>false</xr:MultiLine>
+					<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+					<xr:CreateOnInput>Auto</xr:CreateOnInput>
+					<xr:MaxValue xsi:nil="true"/>
+					<xr:ToolTip/>
+					<xr:ExtendedEdit>false</xr:ExtendedEdit>
+					<xr:Format/>
+					<xr:ChoiceForm/>
+					<xr:QuickChoice>Auto</xr:QuickChoice>
+					<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+					<xr:EditFormat/>
+					<xr:PasswordMode>false</xr:PasswordMode>
+					<xr:DataHistory>Use</xr:DataHistory>
+					<xr:MarkNegatives>false</xr:MarkNegatives>
+					<xr:MinValue xsi:nil="true"/>
+					<xr:Synonym/>
+					<xr:Comment/>
+					<xr:FullTextSearch>Use</xr:FullTextSearch>
+					<xr:ChoiceParameterLinks/>
+					<xr:FillValue xsi:nil="true"/>
+					<xr:Mask/>
+					<xr:ChoiceParameters/>
+				</xr:StandardAttribute>
+			</StandardAttributes>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="9c843808-2c1a-447b-bfd9-303c01311769">
+				<Properties>
+					<Name>Обработчик1СWebСервисОборудование</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Web-сервис оборудование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Web-сервіс обладнання</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>WebСервисОборудование</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="640cda29-5303-45da-be8e-dd1a11bed532">
+				<Properties>
+					<Name>Обработчик1СДисплейПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дисплей покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дисплей покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="af9fce50-1ffc-44b7-b1e5-8593f7fa41f2">
+				<Properties>
+					<Name>Обработчик1СККМOffline</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Офлайн-оборудование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Офлайн-обладнання</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ККМОфлайн</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f1296cd5-9063-4eaa-9ea5-9e6a2c25547e">
+				<Properties>
+					<Name>Обработчик1СПринтерЧеков</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принтер чеков</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Принтер чеків</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ПринтерЧеков</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0a677e6b-626b-40b4-9fbe-104124a3a787">
+				<Properties>
+					<Name>Обработчик1СРарусДисплеиПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рарус:Дисплеи покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Рарус:Дисплеї покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d706ac34-3097-4e1a-a090-d0ed690a910b">
+				<Properties>
+					<Name>Обработчик1ССканерыШтрихкода</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканеры штрихкода (COM)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканери штрихкоду (COM)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СканерШтрихкода</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6091611a-965a-4403-a6ac-4786a63930a5">
+				<Properties>
+					<Name>Обработчик1ССканерыШтрихкодаNative</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканеры штрихкода (NativeApi)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканери штрихкоду (NativeApi)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СканерШтрихкода</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5d298dc5-efa9-45f0-9665-9b6b0252c76a">
+				<Properties>
+					<Name>Обработчик1ССчитывателиМагнитныхКарт</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Считыватели магнитных карт (COM)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Зчитувачі магнітних карток (COM)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательМагнитныхКарт</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d16cba57-1dde-45ce-b8e1-75f08b9933de">
+				<Properties>
+					<Name>Обработчик1ССчитывателиМагнитныхКартNative</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Считыватели магнитных карт (NativeApi)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Зчитувачі магнітних карток (NativeApi)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательМагнитныхКарт</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6f76c28f-3f40-4b5c-b505-624ef6ec5a4f">
+				<Properties>
+					<Name>Обработчик1СФискальныйРегистраторЭмулятор</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Фискальный регистратор (эмулятор)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Фіскальний реєстратор (емулятор)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ФискальныйРегистратор</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4389a400-bbb2-47e8-ab8d-321e6acaf951">
+				<Properties>
+					<Name>Обработчик1СЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Электронные весы (NativeApi)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Електронні ваги (NativeApi)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d9721a2b-f955-4248-9d0e-e006d3b7433a">
+				<Properties>
+					<Name>ОбработчикACOMВесыСПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ACOM:Весы с печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ACOM:Ваги з друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bfb711e4-006f-4a18-a8a1-48869f52cf64">
+				<Properties>
+					<Name>ОбработчикBizerbaВесыСПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Bizerba: Драйвер весов с печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Bizerba: Драйвер вагів з друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="96e0b4b7-1941-44d7-9695-0720ac5fdc9c">
+				<Properties>
+					<Name>ОбработчикCashalotФискальныйРегистратор</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Cashalot:Программный РРО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Cashalot:Програмний РРО</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ФискальныйРегистратор</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8fccbf91-d95e-4116-ae2b-2bde65f37a3f">
+				<Properties>
+					<Name>ОбработчикCASВесыСПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CAS:Весы с печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>CAS:Ваги з друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="eeb30c47-1eeb-46a2-a327-a1bba111f058">
+				<Properties>
+					<Name>ОбработчикCASЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CAS:Электронные весы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>CAS:Електронні ваги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="30311453-3a66-4586-8227-fc5b7c84734d">
+				<Properties>
+					<Name>ОбработчикCASЭлектронныеВесы2х</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>CAS: Электронные весы 2.х</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>CAS: Електронні ваги 2.х</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f3af3404-9a2b-4df5-abe9-7bb5f4137355">
+				<Properties>
+					<Name>ОбработчикERFIDСчитывательRFID</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ERFID:Считыватель RFID</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ERFID:Зчитувач RFID</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательRFID</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="984f3303-eae7-45c4-859c-995c865811c4">
+				<Properties>
+					<Name>ОбработчикIronLogicСчитывателиБесконтактныхКарт</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>IronLogic:Считыватели бесконтактных карт Z-2</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>IronLogic:Зчитувачі безконтактних карток Z-2</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательМагнитныхКарт</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2d5eaffb-f030-45c4-936e-6857da52ab36">
+				<Properties>
+					<Name>ОбработчикISBCСчитывательRFID</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ISBC:Считыватель RFID</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ISBC:Зчитувач RFID</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательRFID</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9cd72b2a-d59e-438b-837c-f7adbc5b9f19">
+				<Properties>
+					<Name>ОбработчикPOSUAДисплеиПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>POSUA:Дисплеи покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>POSUA:Дисплеї покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9f9d7b6a-0c95-4f90-8a6e-4363ee413329">
+				<Properties>
+					<Name>ОбработчикRightScanТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>RightScan:Терминалы сбора данных (ПО RS:Mobile ACS)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>RightScan:Термінали збору даних (ПЗ RS:Mobile ACS)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="235d2316-634a-42f6-8c7c-6a546feca7f7">
+				<Properties>
+					<Name>ОбработчикSKAMUNIPOSЭквайринговыеСистемы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>SKAM-UNIPOS:Эквайринговое решение СофтКейс</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>SKAM-UNIPOS:Еквайрингове рішення СофтКейс</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭквайринговыйТерминал</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="809142ae-57bb-424f-a90d-44ebaafa7db5">
+				<Properties>
+					<Name>ОбработчикSkyPOSЭквайринговыеТерминалы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>SkyPOS:Эквайринговые терминалы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>SkyPOS:Еквайрингові термінали</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭквайринговыйТерминал</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d951f10f-cfd5-494d-9811-b3e67a314411">
+				<Properties>
+					<Name>ОбработчикАртСофтФискальныйРегистратор</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АртСофт: Фискальный регистратор</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АртСофт: Фіскальний реєстратор</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ФискальныйРегистратор</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7fb6dd39-05ea-4a54-a0e0-d97a7072d098">
+				<Properties>
+					<Name>ОбработчикАТОЛВесыСПечатьюЭтикеток8X</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Весы c печатью этикеток 8.X</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Ваги з друком етикеток 8.X</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="02235eb2-fc28-4809-b715-ab91063772da">
+				<Properties>
+					<Name>ОбработчикАтолДисплеиПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Дисплеи покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Дисплеї покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ab796095-2eba-4e17-825a-132aba06a50d">
+				<Properties>
+					<Name>ОбработчикАтолДисплеиПокупателя8X</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Дисплеи покупателя 8.Х</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Дисплеї покупця 8.Х</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6d612c75-cdac-45f2-9810-3f94401534b5">
+				<Properties>
+					<Name>ОбработчикАтолККМOffline</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:ККМ Офлайн</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:ККМ Офлайн</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ККМОфлайн</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3fe785f5-f5d8-4648-9cec-91bc30cb3f9f">
+				<Properties>
+					<Name>ОбработчикАтолПринтераЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Принтера этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Принтери етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ПринтерЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d5af826b-3a92-4681-bb5e-dae5e1516375">
+				<Properties>
+					<Name>ОбработчикАтолСканерыШтрихкода</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Сканеры штрихкода</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Сканери штрихкоду</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СканерШтрихкода</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="26b43144-e17e-4556-8eb7-e0eb25249b21">
+				<Properties>
+					<Name>ОбработчикАтолСканерыШтрихкода8X</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Сканеры штрихкода 8.Х</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Сканери штрихкоду 8.Х</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СканерШтрихкода</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="972ed56f-fa36-4d01-b73f-1f74abf5037b">
+				<Properties>
+					<Name>ОбработчикАтолСчитывателиМагнитныхКарт</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Считыватели магнитных карт</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Зчитувачі магнітних карток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательМагнитныхКарт</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="defdccf0-3e72-4de0-923b-84ce574cd445">
+				<Properties>
+					<Name>ОбработчикАтолСчитывателиМагнитныхКарт8X</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Считыватели магнитных карт 8.Х</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Зчитувачі магнітних карток 8.Х</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательМагнитныхКарт</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cb572206-30fc-4702-a2f5-711397e11c1c">
+				<Properties>
+					<Name>ОбработчикАтолТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Терминалы сбора данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Термінали збору даних</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bfd1039b-4767-442c-93eb-e8d8ba200c84">
+				<Properties>
+					<Name>ОбработчикАтолТерминалыСбораДанныхMobileLogistics</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Терминалы сбора данных MobileLogistics 8.Х</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Термінали збору даних MobileLogistics 8.Х</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a0edd2c5-0d9d-4669-a373-0ee6074df4e6">
+				<Properties>
+					<Name>ОбработчикАтолЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Электронные весы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Електронні ваги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="91f5da46-00f1-494a-afe0-53d550b0ffdc">
+				<Properties>
+					<Name>ОбработчикАтолЭлектронныеВесы8X</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>АТОЛ:Электронные весы 8.Х</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>АТОЛ:Електронні ваги 8.Х</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8ea16cd9-a62e-4598-8f6c-6bd55d4a7480">
+				<Properties>
+					<Name>ОбработчикГексагонПринтераЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гексагон:Принтера этикеток Zebra,Proton,Toshiba-TEC,Datamax-O neil</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Гексагон:Принтери етикеток Zebra,Proton,Toshiba-TEC,Datamax-O neil</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ПринтерЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3fb0f944-27d7-496e-b454-9d3b880f912d">
+				<Properties>
+					<Name>ОбработчикГексагонСканерыШтрихкода</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гексагон:Сканеры штрихкода Proton</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Гексагон:Сканери штрихкоду Proton</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СканерШтрихкода</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="66a698a8-d1b6-4306-8b2c-e513250c7293">
+				<Properties>
+					<Name>ОбработчикГексагонТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гексагон:Терминалы сбора данных Goods</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Гексагон:Термінали збору даних Goods</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9dda0853-53b6-4531-adc5-a29653d373e0">
+				<Properties>
+					<Name>ОбработчикККСДисплеиПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ККС:Дисплеи покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ККС:Дисплеї покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f844b4e0-f43f-471a-93a1-dea9d889c529">
+				<Properties>
+					<Name>ОбработчикКлеверенсСчитывателиRFID</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Клеверенс:Cчитыватели RFID</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Клеверенс:Зчитувачі RFID</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>АПК:216 - устоявшиеся сокращения</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9973226e-8f79-41ff-b62b-1519341c11e7">
+				<Properties>
+					<Name>ОбработчикКлеверенсТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Клеверенс:Терминалы сбора данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Клеверенс:Термінали збору даних</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="dcf8e756-a15a-4f27-8cda-d167dc46957e">
+				<Properties>
+					<Name>ОбработчикКристаллСервисДисплеиПокупателяVikiVision</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кристалл Сервис:Дисплей покупателя VikiVision</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Кристал Сервіс:Дисплей покупця VikiVision</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="520a0368-b13d-415b-b5c7-f3b002c55e73">
+				<Properties>
+					<Name>ОбработчикМассаКВесыСПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Масса-К:Весы с печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Масса-К:Ваги з друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="68389e16-75ce-40c1-97e0-a0c1283a91fa">
+				<Properties>
+					<Name>ОбработчикМассаКЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Масса-К:Электронные весы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Масса-К:Електронні ваги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="4faa8e43-5ce7-4e07-a333-2a9038a08476">
+				<Properties>
+					<Name>ОбработчикМАСЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МАС:Электронные весы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>МАС:Електронні ваги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="917240b1-0ba9-41dd-9c98-a0d095c0688c">
+				<Properties>
+					<Name>ОбработчикПБФЭквайринговыеТерминалы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ПБФ:Драйвер терминала Aisino</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ПБФ:Драйвер терминала Aisino</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭквайринговыйТерминал</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="933fea9a-488c-45ea-9103-76051e983a7c">
+				<Properties>
+					<Name>ОбработчикПриватбанкЭквайринговыеТерминалы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Приватбанк: Эквайринговые терминалы Ingenico ECRCommX</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Приватбанк: Еквайрингові термінали Ingenico ECRCommX</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭквайринговыйТерминал</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ac601922-7ec2-474a-83fe-538fb663c37a">
+				<Properties>
+					<Name>ОбработчикРБСВесыCПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РБС:Весы c печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>РБС:Ваги c друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c526b3f2-f8c8-45ad-94f8-e12f27802a11">
+				<Properties>
+					<Name>ОбработчикСервисПлюсВесыСПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СервисПлюс:Весы с печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>СервисПлюс:Ваги з друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ec391a89-80f3-4eaa-81e2-c4c0fdd99c0a">
+				<Properties>
+					<Name>ОбработчикСервисПлюсЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СервисПлюс:Электронные весы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>СервисПлюс:Електронні ваги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="bfaee19a-4bcf-47d7-bbad-3946786ca669">
+				<Properties>
+					<Name>ОбработчикСканкодДисплеиПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Дисплеи покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Дисплеї покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1bb1d54e-b60a-491f-ba76-ca9a973c0904">
+				<Properties>
+					<Name>ОбработчикСканкодДисплеиПокупателяNative</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Дисплеи покупателя (NativeAPI)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Дисплеї покупця (NativeAPI)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c857ac3a-68b1-42b9-9dfd-93ab2d1fba77">
+				<Properties>
+					<Name>ОбработчикСканкодПринтераЭтикетокGodexEZPL8Native</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Принтеры этикеток GodexEZPL8 (NativeAPI)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Принтери етикеток GodexEZPL8 (NativeAPI)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ПринтерЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b9fcc8eb-fd2f-4780-b6a5-70bb6d30fac7">
+				<Properties>
+					<Name>ОбработчикСканкодСканерыШтрихкода</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Сканеры штрихкода</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Сканери штрихкода</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СканерШтрихкода</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="84180d74-2b80-4aad-adc0-554a0ebbbf0b">
+				<Properties>
+					<Name>ОбработчикСканкодСчитывательRFIDCipherLab</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Считыватели RFID CipherLab</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Зчитувачі RFID CipherLab</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>СчитывательRFID</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d77e5534-5b70-465f-b15e-19e3d0c6782e">
+				<Properties>
+					<Name>ОбработчикСканкодТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Терминалы сбора данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Термінали збору даних</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="768e28d2-e8dd-4bc6-aff4-a587eb1d7949">
+				<Properties>
+					<Name>ОбработчикСканкодТерминалыСбораДанныхCipherLab8G2</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Терминалы сбора данных CipherLab8 G2</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Термінали збору даних CipherLab8 G2</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9b42453f-1de7-4aed-8330-106edc1c7cd7">
+				<Properties>
+					<Name>ОбработчикСканкодТерминалыСбораДанныхNative</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сканкод:Терминалы сбора данных CipherLAB 8x00 (NativeApi)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сканкод:Термінали збору даних CipherLAB 8x00 (NativeApi)</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9f13a35f-95b8-4bde-9bad-480612fa5f32">
+				<Properties>
+					<Name>ОбработчикСканситиПринтераЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скансити:Принтер печати этикеток TSC</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Скансіті:Принтер друку етикеток TSC</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ПринтерЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="aef0484e-2a19-48ee-9c25-525d59199433">
+				<Properties>
+					<Name>ОбработчикСканситиТерминалСбораДанныхCitySoftBusiness</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скансити:Терминал сбора данных CitySoft Business</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Скансіті:Термінал збору даних CitySoft Business</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="264a4c30-d115-4769-87bd-cddaa3747808">
+				<Properties>
+					<Name>ОбработчикСканситиТерминалСбораДанныхCitySoftLite</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скансити:Терминал сбора данных CitySoft Lite</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Скансіті:Термінал збору даних CitySoft Lite</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0fd2f42a-44be-4f3a-bad4-31bac6f88b64">
+				<Properties>
+					<Name>ОбработчикСканситиТерминалСбораДанныхCitySoftStandart</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скансити:Терминал сбора данных CitySoft Standart</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Скансіті:Термінал збору даних CitySoft Standart</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e2c7dbdf-6807-4974-aa9d-35331cd88f96">
+				<Properties>
+					<Name>ОбработчикСканситиТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Скансити:Терминалы сбора данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Скансіті:Термінал збору даних</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e9412e04-b19c-4142-b6f9-1d6575e3c282">
+				<Properties>
+					<Name>ОбработчикШтрихМВесыСПечатьюЭтикеток</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:Весы с печатью этикеток</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:Ваги з друком етикеток</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a305ed53-6d00-4e68-be4f-e2580960a7a9">
+				<Properties>
+					<Name>ОбработчикШтрихМВесыСПечатьюЭтикетокШтрихПринт</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:Весы с печатью этикеток ШТРИХ-ПРИНТ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:Ваги з друком етикеток ШТРИХ-ПРИНТ</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ВесыСПечатьюЭтикеток</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="974336c6-63ae-4f03-aaf7-b52ce2c7f207">
+				<Properties>
+					<Name>ОбработчикШтрихМДисплеиПокупателя</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:Дисплеи покупателя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:Дисплеї покупця</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ДисплейПокупателя</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="535cfe1f-6a7b-4830-ad69-e7b4f0335575">
+				<Properties>
+					<Name>ОбработчикШтрихМККМOffline</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:ККМ Офлайн</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:ККМ Офлайн</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ККМОфлайн</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f52d8734-d18b-49b5-ba1b-952ec1dc4d34">
+				<Properties>
+					<Name>ОбработчикШтрихМТерминалыСбораДанных</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:Терминалы сбора данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:Термінали збору даних</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ТерминалСбораДанных</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cb829d05-c466-4f45-ab17-513f607876b7">
+				<Properties>
+					<Name>ОбработчикШтрихМЭлектронныеВесы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:Электронные весы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:Електронні ваги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="576f9c3e-6700-450b-b754-b56a558e8cb2">
+				<Properties>
+					<Name>ОбработчикШтрихМЭлектронныеВесыPOS2</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ШТРИХ-М:Электронные весы POS2</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ШТРИХ-М:Електронні ваги POS2</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>ЭлектронныеВесы</Comment>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

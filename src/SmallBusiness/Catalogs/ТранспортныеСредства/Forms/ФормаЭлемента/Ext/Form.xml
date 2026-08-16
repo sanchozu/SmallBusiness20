@@ -1,0 +1,494 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<CommandSet>
+		<ExcludedCommand>Delete</ExcludedCommand>
+	</CommandSet>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбщаяКомандаДополнительныеСведенияКоманднаяПанель" id="55">
+				<Type>CommandBarButton</Type>
+				<CommandName>CommonCommand.ДополнительныеСведенияКоманднаяПанель</CommandName>
+				<DataPath>Объект.Ref</DataPath>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаОбщаяКомандаДополнительныеСведенияКоманднаяПанельРасширеннаяПодсказка" id="56"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<Enabled>false</Enabled>
+			<TitleLocation>Left</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<VerticalStretch>false</VerticalStretch>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</LabelField>
+		<UsualGroup name="СтраницаТранспортноеСредство" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Транспортное средство</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Транспортний засіб</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<United>false</United>
+			<ExtendedTooltip name="СтраницаТранспортноеСредствоРасширеннаяПодсказка" id="31"/>
+			<ChildItems>
+				<InputField name="ВидТранспортногоСредства" id="20">
+					<DataPath>Объект.ВидТранспортногоСредства</DataPath>
+					<SkipOnInput>true</SkipOnInput>
+					<ContextMenu name="ВидТранспортногоСредстваКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ВидТранспортногоСредстваРасширеннаяПодсказка" id="22"/>
+					<Events>
+						<Event name="OnChange">ВидТранспортногоСредстваПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ВидПеревозки" id="59">
+					<DataPath>Объект.ВидПеревозки</DataPath>
+					<ContextMenu name="ВидПеревозкиКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ВидПеревозкиРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>15</MaxWidth>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+					<Events>
+						<Event name="OnChange">КодПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Марка" id="7">
+					<DataPath>Объект.Марка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МаркаКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="МаркаРасширеннаяПодсказка" id="9"/>
+					<Events>
+						<Event name="OnChange">МаркаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДействующаяЛицензионнаяКарточка" id="25">
+					<DataPath>Объект.ДействующаяЛицензионнаяКарточка</DataPath>
+					<ContextMenu name="ДействующаяЛицензионнаяКарточкаКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ДействующаяЛицензионнаяКарточкаРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<InputField name="ОсновнойПрицеп" id="62">
+					<DataPath>Объект.ОсновнойПрицеп</DataPath>
+					<ChoiceParameters>
+						<app:item name="Отбор.ВидТранспортногоСредства">
+							<app:value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыТранспортныхСредств.EnumValue.БуксируемоеТС</Value>
+							</app:value>
+						</app:item>
+					</ChoiceParameters>
+					<ContextMenu name="ОсновнойПрицепКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ОсновнойПрицепРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<UsualGroup name="ГруппаРазмеры" id="65">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа размеры</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Група розміри</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа размеры</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Група розміри</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаРазмерыРасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<InputField name="Длина" id="67">
+							<DataPath>Объект.Длина</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Длина</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Довжина</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="ДлинаКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ДлинаРасширеннаяПодсказка" id="69"/>
+						</InputField>
+						<LabelDecoration name="ДлинаЕдиницаИзмерения" id="70">
+							<Width>1</Width>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>м</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>м</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ДлинаЕдиницаИзмеренияКонтекстноеМеню" id="71"/>
+							<ExtendedTooltip name="ДлинаЕдиницаИзмеренияРасширеннаяПодсказка" id="72"/>
+						</LabelDecoration>
+						<InputField name="Ширина" id="73">
+							<DataPath>Объект.Ширина</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ширина</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Ширина</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="ШиринаКонтекстноеМеню" id="74"/>
+							<ExtendedTooltip name="ШиринаРасширеннаяПодсказка" id="75"/>
+						</InputField>
+						<LabelDecoration name="ШиринаЕдиницаИзмерения" id="76">
+							<Width>1</Width>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>м</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>м</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ШиринаЕдиницаИзмеренияКонтекстноеМеню" id="77"/>
+							<ExtendedTooltip name="ШиринаЕдиницаИзмеренияРасширеннаяПодсказка" id="78"/>
+						</LabelDecoration>
+						<InputField name="Высота" id="79">
+							<DataPath>Объект.Высота</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Высота</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Висота</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="ВысотаКонтекстноеМеню" id="80"/>
+							<ExtendedTooltip name="ВысотаРасширеннаяПодсказка" id="81"/>
+						</InputField>
+						<LabelDecoration name="ВысотаЕдиницаИзмерения" id="82">
+							<Width>1</Width>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>м</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>м</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ВысотаЕдиницаИзмеренияКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="ВысотаЕдиницаИзмеренияРасширеннаяПодсказка" id="84"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГрузоподъемностьВместимость" id="85">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Грузоподъемность вместимость</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Вантажопідйомність місткість</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Грузоподъемность вместимость</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Вантажопідйомність місткість</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГрузоподъемностьВместимостьExtendedTooltip" id="86"/>
+					<ChildItems>
+						<InputField name="ГрузоподъемностьВТоннах" id="87">
+							<DataPath>Объект.ГрузоподъемностьВТоннах</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Грузоподъемность</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Вантажопідйомність</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ГрузоподъемностьВТоннахКонтекстноеМеню" id="88"/>
+							<ExtendedTooltip name="ГрузоподъемностьВТоннахРасширеннаяПодсказка" id="89"/>
+						</InputField>
+						<LabelDecoration name="ВесЕдиницаИзмерения" id="90">
+							<Width>1</Width>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>т</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>т</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ВесЕдиницаИзмеренияКонтекстноеМеню" id="91"/>
+							<ExtendedTooltip name="ВесЕдиницаИзмеренияРасширеннаяПодсказка" id="92"/>
+						</LabelDecoration>
+						<InputField name="ВместимостьВКубическихМетрах" id="93">
+							<DataPath>Объект.ВместимостьВКубическихМетрах</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вместимость</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Місткість</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ВместимостьВКубическихМетрахКонтекстноеМеню" id="94"/>
+							<ExtendedTooltip name="ВместимостьВКубическихМетрахРасширеннаяПодсказка" id="95"/>
+						</InputField>
+						<LabelDecoration name="ОбъемЕдиницаИзмерения" id="96">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>м3</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>м3</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>в кубических метрах</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>в кубічних метрах</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ОбъемЕдиницаИзмеренияКонтекстноеМеню" id="97"/>
+							<ExtendedTooltip name="ОбъемЕдиницаИзмеренияРасширеннаяПодсказка" id="98"/>
+						</LabelDecoration>
+						<InputField name="Масса" id="99">
+							<DataPath>Объект.Масса</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Масса по техпаспорту</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Маса за техпаспортом</v8:content>
+								</v8:item>
+							</Title>
+							<Width>8</Width>
+							<ContextMenu name="МассаКонтекстноеМеню" id="100"/>
+							<ExtendedTooltip name="МассаРасширеннаяПодсказка" id="101"/>
+						</InputField>
+						<LabelDecoration name="ВесЕдиницаИзмерения1" id="102">
+							<Width>2</Width>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>т</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>т</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>в тоннах</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ContextMenu name="ВесЕдиницаИзмерения1КонтекстноеМеню" id="103"/>
+							<ExtendedTooltip name="ВесЕдиницаИзмерения1РасширеннаяПодсказка" id="104"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные реквизиты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Додаткові реквізити</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="54"/>
+		</UsualGroup>
+		<Button name="СоздатьНовыйДопРеквизит" id="57">
+			<Type>UsualButton</Type>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<CommandName>Form.Command.ДобавитьДополнительныйРеквизит</CommandName>
+			<ShapeRepresentation>None</ShapeRepresentation>
+			<ExtendedTooltip name="СоздатьНовыйДопРеквизитРасширеннаяПодсказка" id="58"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ТранспортныеСредства</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="НаборСвойств_Справочник_ТранспортныеСредства" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор свойств справочник транспортные средства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.НаборыДополнительныхРеквизитовИСведений</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ДобавитьДополнительныйРеквизит" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>+ Свой реквизит</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>+ Свій реквізит</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить дополнительный реквизит для контрагентов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Додати додатковий реквізит для контрагентів</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьДополнительныйРеквизит</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьДополнительныеРеквизитыИСведения</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<CommandBar>
+			<Item>
+				<Command>CommonCommand.ДополнительныеСведенияКоманднаяПанель</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormCommandBarImportant</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

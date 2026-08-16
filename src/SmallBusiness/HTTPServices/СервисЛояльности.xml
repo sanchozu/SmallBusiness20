@@ -1,0 +1,394 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<HTTPService uuid="07392695-ab3c-429a-896e-8de7fca09433">
+		<Properties>
+			<Name>СервисЛояльности</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сервер лояльности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Сервер лояльності</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<RootURL>loyaltyservice</RootURL>
+			<ReuseSessions>AutoUse</ReuseSessions>
+			<SessionMaxAge>20</SessionMaxAge>
+		</Properties>
+		<ChildObjects>
+			<URLTemplate uuid="e0c5bdf0-f740-4f5f-8163-33df54ae0af2">
+				<Properties>
+					<Name>ПолучитьБонусыКлиента</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Получить бонусы клиента</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Отримати бонуси клієнта</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/getclientbonuses/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="49263947-3a82-42d6-84c4-048d629e17f4">
+						<Properties>
+							<Name>GET</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>ПолучитьБонусыКлиентаGET</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="a052e13f-4aef-45c9-97b4-d6c18317fa88">
+				<Properties>
+					<Name>РазблокироватьБонусыКлиента</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разблокировать бонусы клиента</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Розблоковувати бонуси клієнта</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/unlockclientbonuses/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="857ffed1-377a-471c-9b3b-a3d415e3dcaf">
+						<Properties>
+							<Name>POST</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>РазблокироватьБонусыКлиентаPOST</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="805e97e2-200d-4ba2-b020-a917f3f2315b">
+				<Properties>
+					<Name>СписатьБонусыКлиента</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Списать бонусы клиента</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Списати бонуси клієнта</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/writeoffclientbonuses/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="b4c7074c-18cf-434d-9dd0-ef76c43653cc">
+						<Properties>
+							<Name>POST</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>СписатьБонусыКлиентаPOST</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="416f8e2b-ad66-4111-a6a8-d8eb598f80e2">
+				<Properties>
+					<Name>ВыдатьКартуКлиенту</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выдать карту клиенту</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Видати картку клієнтові</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/issueclientcard/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="0d7c9d62-7f80-4518-8bb0-78634c186ec9">
+						<Properties>
+							<Name>POST</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>ВыдатьКартуКлиентуPOST</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="5ae83dba-8d2d-4b15-9c24-063fe13104e6">
+				<Properties>
+					<Name>ИнформацияОЗапретахПродаж</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Информация о запретах продаж</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Інформація про заборони продажів</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/salesrestrictionsinfo/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="d62ee234-bba0-4b57-9798-71942bf909e1">
+						<Properties>
+							<Name>GET</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>ИнфомацияОЗапретахПродажGET</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="ad85cafe-bd8e-4c6b-95a2-5d7e2f277ca2">
+				<Properties>
+					<Name>ПолучитьДанныеПодарочногоСертификата</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Получить данные подарочного сертификата</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Отримати дані подарункового сертифікату</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/getgiftcardinfo/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="789c8900-e5e6-49ff-a1ec-16acbb178701">
+						<Properties>
+							<Name>GET</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>ПолучитьДанныеПодарочногоСертификатаGET</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="201f8e7d-1351-41f8-992b-e416c3895374">
+				<Properties>
+					<Name>РазблокироватьПодарочныйСертификат</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разблокировать подарочный сертификат</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Розблоковувати подарунковий сертифікат</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/unlockgiftcard/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="e5b4f307-fa29-4b0f-b371-9835b7642be4">
+						<Properties>
+							<Name>POST</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>РазблокироватьПодарочныйСертификатPOST</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="5fe290bb-d2f7-4c67-b619-159751be6089">
+				<Properties>
+					<Name>СписатьПодарочныйСертификат</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Списать подарочный сертификат</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Списати подарунковий сертифікат</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/writeoffgiftcard/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="cde0732a-f573-4235-8cfa-6523db56c733">
+						<Properties>
+							<Name>POST</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>POST</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>СписатьПодарочныйСертификатPOST</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="99faea2f-eac1-4cee-aa00-67951b6270c9">
+				<Properties>
+					<Name>ИспользоватьАвтоматическиеСкидки</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Использовать автоматические скидки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Використовувати автоматичні знижки</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/useautomaticdiscounts/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="4a967be5-9229-47f4-8eea-f18123864fcb">
+						<Properties>
+							<Name>GET</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>ИспользоватьАвтоматическиеСкидкиGET</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="9234fb54-50c1-4940-87c9-9e56f7cbfbdd">
+				<Properties>
+					<Name>РассчитатьАвтоматическиеСкидки</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рассчитать автоматические скидки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Розрахувати автоматичні знижки</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/calculatediscounts/</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="c9af0002-f71e-44d0-9c80-79db3005fd92">
+						<Properties>
+							<Name>GET</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>GET</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>РассчитатьАвтоматическиеСкидкиGET</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+		</ChildObjects>
+	</HTTPService>
+</MetaDataObject>

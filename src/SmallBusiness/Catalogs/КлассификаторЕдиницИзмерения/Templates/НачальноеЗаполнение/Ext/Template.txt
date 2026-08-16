@@ -1,0 +1,4 @@
+﻿<Items Description="Начальное заполнение справочника Классификатор единиц измерения" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ч" Name="ч" NameUkr="год"/>
+	<Item PredefinedName="шт" Name="шт" NameUkr="шт"/>
+</Items>

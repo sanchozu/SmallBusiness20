@@ -1,0 +1,321 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<CommandsVisibility>
+		<Command name="0:f2c86b3a-c320-49d0-b1d7-d83f6a92b8ee">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DataProcessor.ЗагрузитьДанныеСайта.Command.КомандаФормаНастроекЗагрузки">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.ВидыАлкогольнойПродукции.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.ВидыНалогов.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.Календари.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.Кассы.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.КассыККМ.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.КатегорииНоменклатуры.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.КлассификаторЕдиницИзмерения.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.Комиссии.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.ЛицензииПоставщиковАлкогольнойПродукции.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.НаправленияДеятельности.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.РолиКонтактныхЛиц.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.СпособыОплаты.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.СтавкиНДС.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.СтраныМира.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.ТранспортныеСредства.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.ФизическиеЛица.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.ОткрытьВводНачальныхОстатков">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:5bb6f177-eff6-4589-b7e5-450278c8d4a5">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:46d09b44-53f4-4d49-bdc4-fbecafd2aab1">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:a7cf62c5-c302-49d5-a24d-c6beb91c4c7c">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DataProcessor.ЗагрузкаДанныхИзВнешнегоИсточника.StandardCommand.Open">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DataProcessor.ЗагрузкаДанныхИзВнешнегоИсточника.Command.ЗагрузкаДанныхИзВнешнегоИсточника">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DataProcessor.ЗагрузитьДанныеСайта.StandardCommand.Open">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:899976d0-2840-4925-81b1-adf6b421841e">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:fdd59918-2a5a-4d92-bdf3-602a819eebea">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:c37e0be3-02ff-4813-9ba0-dca358869ed8">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:72fbf973-80eb-4f99-8d47-c39b33f4dff9">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="CommonCommand.ДополнительныеОбработкиКомпания">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+	</CommandsVisibility>
+	<CommandsPlacement>
+		<Command name="Catalog.ВидыАлкогольнойПродукции.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.ВидыНалогов.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.Календари.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.Кассы.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.КассыККМ.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.КатегорииНоменклатуры.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.КлассификаторЕдиницИзмерения.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.Комиссии.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.ЛицензииПоставщиковАлкогольнойПродукции.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.НаправленияДеятельности.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.РолиКонтактныхЛиц.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.СпособыОплаты.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.СтавкиНДС.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.СтраныМира.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.ТранспортныеСредства.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="Catalog.ФизическиеЛица.StandardCommand.OpenList">
+			<CommandGroup>NavigationPanelSeeAlso</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="CommonCommand.ОткрытьВводНачальныхОстатков">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:5bb6f177-eff6-4589-b7e5-450278c8d4a5">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:46d09b44-53f4-4d49-bdc4-fbecafd2aab1">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:a7cf62c5-c302-49d5-a24d-c6beb91c4c7c">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="DataProcessor.ЗагрузкаДанныхИзВнешнегоИсточника.StandardCommand.Open">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="DataProcessor.ЗагрузкаДанныхИзВнешнегоИсточника.Command.ЗагрузкаДанныхИзВнешнегоИсточника">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="DataProcessor.ЗагрузитьДанныеСайта.StandardCommand.Open">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:899976d0-2840-4925-81b1-adf6b421841e">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:fdd59918-2a5a-4d92-bdf3-602a819eebea">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:c37e0be3-02ff-4813-9ba0-dca358869ed8">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="0:72fbf973-80eb-4f99-8d47-c39b33f4dff9">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="CommonCommand.ДополнительныеОбработкиКомпания">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+	</CommandsPlacement>
+	<CommandsOrder>
+		<Command name="CommonCommand.ОткрытьВводНачальныхОстатков">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="0:5bb6f177-eff6-4589-b7e5-450278c8d4a5">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="0:46d09b44-53f4-4d49-bdc4-fbecafd2aab1">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="0:a7cf62c5-c302-49d5-a24d-c6beb91c4c7c">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="DataProcessor.ЗагрузкаДанныхИзВнешнегоИсточника.StandardCommand.Open">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="DataProcessor.ЗагрузкаДанныхИзВнешнегоИсточника.Command.ЗагрузкаДанныхИзВнешнегоИсточника">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="DataProcessor.ЗагрузитьДанныеСайта.StandardCommand.Open">
+			<CommandGroup>CommandGroup.НачальныеОстатки</CommandGroup>
+		</Command>
+		<Command name="0:899976d0-2840-4925-81b1-adf6b421841e">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
+		<Command name="0:fdd59918-2a5a-4d92-bdf3-602a819eebea">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
+		<Command name="0:c37e0be3-02ff-4813-9ba0-dca358869ed8">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
+		<Command name="0:72fbf973-80eb-4f99-8d47-c39b33f4dff9">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
+		<Command name="CommonCommand.ДополнительныеОбработкиКомпания">
+			<CommandGroup>CommandGroup.Сервис</CommandGroup>
+		</Command>
+	</CommandsOrder>
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.Компания.Subsystem.Компания</Subsystem>
+		<Subsystem>Subsystem.Компания.Subsystem.ФинансовыеОперации</Subsystem>
+		<Subsystem>Subsystem.Компания.Subsystem.ВнеоборотныеАктивы</Subsystem>
+		<Subsystem>Subsystem.Компания.Subsystem.Планирование</Subsystem>
+		<Subsystem>3180edc7-40d6-431d-8c62-4fef782d1dc7</Subsystem>
+		<Subsystem>Subsystem.Компания.Subsystem.Аналитика</Subsystem>
+		<Subsystem>Subsystem.Компания.Subsystem.РасчетыПоПрочимОперациям</Subsystem>
+		<Subsystem>Subsystem.Компания.Subsystem.РазвитиеБизнеса</Subsystem>
+	</SubsystemsOrder>
+	<GroupsOrder>
+		<Group>CommandGroup.НачальныеОстатки</Group>
+		<Group>CommandGroup.Сервис</Group>
+	</GroupsOrder>
+</CommandInterface>

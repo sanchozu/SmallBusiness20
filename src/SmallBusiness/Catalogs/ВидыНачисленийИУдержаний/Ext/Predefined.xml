@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.16">
+	<Item id="a2170393-efd5-46ad-aa87-37f6a93934d2">
+		<Name>ВзносыФОТ</Name>
+		<Code>ВзносыФОТ           </Code>
+		<Description>Взносы  на ФОТ</Description>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="aaadb4b4-b257-4254-8ec9-2388e7f77161">
+				<Name>БезработицаФОТ</Name>
+				<Code>БезработицаФОТ      </Code>
+				<Description>Безработица ФОТ (основной состав)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d28211aa-c43b-4e80-90bc-711ebbbfee06">
+				<Name>ЕСВ_ФОТ_инв</Name>
+				<Code>ЕСВ_ФОТ_инв         </Code>
+				<Description>ЕСВ ФОТ (инвалиды)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="25d4cc67-dd65-4f10-a201-8bceb4d2e4e4">
+				<Name>ЕСВ_ФОТ</Name>
+				<Code>ЕСВ_ФОТ             </Code>
+				<Description>ЕСВ ФОТ (основной состав)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="85e32765-28bf-45d3-aaf9-7aeb66366a2c">
+				<Name>ПенсионныйФОТИнв</Name>
+				<Code>ПенсионныйФОТИнв    </Code>
+				<Description>Пенсионный ФОТ (инвалиды)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="a3acc7ae-2aeb-4b74-8cac-37690d35a40b">
+				<Name>ПенсионныйФОТ</Name>
+				<Code>ПенсионныйФОТ       </Code>
+				<Description>Пенсионный ФОТ (основной состав)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="cee12102-1d1d-4687-9a59-3678d25287a1">
+				<Name>СоцстрахНесчФОТ</Name>
+				<Code>СоцстрахНесчФОТ     </Code>
+				<Description>Соцстрах от несч. сл. ФОТ (основной состав)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="bcc4ea1e-841c-41d3-98ca-77fcd383babe">
+				<Name>СоцстрахФОТ</Name>
+				<Code>СоцстрахФОТ         </Code>
+				<Description>Соцстрах ФОТ (основной состав)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="3748c5d0-b029-463d-98eb-468d0d4f87d2">
+		<Name>Взносы</Name>
+		<Code>Взносы              </Code>
+		<Description>Взносы работников из зарплаты</Description>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="897667f9-8238-4dd7-a52d-6f32dde27095">
+				<Name>Безработица</Name>
+				<Code>Безработица         </Code>
+				<Description>Безработица (работник)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="e770bb4a-c0c5-4304-96b5-a85b43f45c68">
+				<Name>ЕСВ_работник</Name>
+				<Code>ЕСВ_работник        </Code>
+				<Description>ЕСВ (работник)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="2c972b8a-15e3-4992-949a-812c1ddc8765">
+				<Name>Пенсионный1_2</Name>
+				<Code>Пенсионный          </Code>
+				<Description>Пенсионный (работник, 1-2%)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="bf13e8c1-705b-4d89-9b9e-68b1c19c9082">
+				<Name>Пенсионный1_5</Name>
+				<Code>Пенсионный1_5       </Code>
+				<Description>Пенсионный (работник, бюджетник или летчик)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="6214ac92-76ba-44ca-8c7d-dd9aa346ef66">
+				<Name>Соцстрах</Name>
+				<Code>Соцстрах            </Code>
+				<Description>Соцстрах (работник)</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="6f3e364d-545b-49a6-be21-84b878f42986">
+		<Name>ОплатаТруда</Name>
+		<Code>ОплатаТруда         </Code>
+		<Description>Оплата труда</Description>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="29493e54-680a-49c0-b788-136e4044726e">
+				<Name>МинОплатаТруда</Name>
+				<Code>МинОплатаТруда      </Code>
+				<Description>Минимальная оплата труда</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="d24cc1d6-2985-41a0-b870-ccd562fa1b5c">
+				<Name>НДФЛ</Name>
+				<Code>101                 </Code>
+				<Description>НДФЛ</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+			<Item id="4be078f0-f31c-4ddb-83c9-1d22b2eb7a97">
+				<Name>ПрожиточныйМинимум</Name>
+				<Code>ПрожиточныйМинимум  </Code>
+				<Description>Прожиточный минимум</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+	<Item id="d1a1b9e5-f82c-4822-8eb6-55b50a487272">
+		<Name>ВоенныйСбор</Name>
+		<Code>ВС                  </Code>
+		<Description>Военный сбор</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="a7d776cf-c1bc-4a6f-83b2-0df4afd63982">
+		<Name>ЕСВ</Name>
+		<Code>ЕСВ                 </Code>
+		<Description>Единый социальный взнос</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="dd2bea00-ab8a-45c2-b0d5-d1fe218b0bac">
+		<Name>ПогашениеЗаймаИзЗарплаты</Name>
+		<Code>ПРЕДОПР09</Code>
+		<Description>Погашение займа из зарплаты</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="7ee3b243-91e4-4353-a9d2-b68bcac8cc6e">
+		<Name>ПроцентыПоЗайму</Name>
+		<Code>ПРЕДОПР10</Code>
+		<Description>Проценты по займу</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="6ae2062e-69b3-4abd-abd0-300fc20c18b3">
+		<Name>СдельнаяОплата</Name>
+		<Code>00-000001</Code>
+		<Description>Сдельная оплата</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1cca57bf-a47d-478d-bb46-6073c2d9cae2">
+		<Name>СдельнаяОплатаПроцент</Name>
+		<Code>00-000002</Code>
+		<Description>Сдельная оплата (процент)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="bb1abe57-0422-401c-a72d-7b279835de7c">
+		<Name>ФиксированнаяСумма</Name>
+		<Code>ПРЕДОПР01</Code>
+		<Description>Сдельная оплата (фиксированная сумма)</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="396f227c-dfac-4951-8b13-9917415658a9">
+		<Name>ПремияЗаПродажи</Name>
+		<Code>ПРЕДОПР11</Code>
+		<Description>Премия за продажи</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

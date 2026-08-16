@@ -1,0 +1,5 @@
+﻿<Items Description="Начальное заполнение справочника Состояния событий и заданий" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="Завершено" Name="Завершено" NameUkr="Завершена"/>
+	<Item PredefinedName="Запланировано" Name="Запланировано" NameUkr="Запланована"/>
+	<Item PredefinedName="Отменено" Name="Отменено" NameUkr="Скасована"/>
+</Items>

@@ -1,0 +1,19 @@
+﻿<Items Description="Начальное заполнение справочника Статья движения денежных средств" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ИнвестиционнаяДеятельность" Name="Инвестиционная деятельность" NameUkr="Інвестиційна діяльність"/>
+	<Item PredefinedName="ИнвестиционныеПлатежи" Name="Платежи" NameUkr="Платежі"/>
+	<Item PredefinedName="ИнвестиционныеПоступления" Name="Поступления" NameUkr="Надходження"/>
+	<Item PredefinedName="ОперационнаяДеятельность" Name="Операционная деятельность" NameUkr="Операційна діяльність"/>
+	<Item PredefinedName="ОперационныеПлатежи" Name="Платежи" NameUkr="Платежі"/>
+	<Item PredefinedName="ОплатаПоставщикам" Name="Оплата поставщикам" NameUkr="Оплата постачальникам"/>
+	<Item PredefinedName="ОперационныеПоступления" Name="Поступления" NameUkr="Надходження"/>
+	<Item PredefinedName="ВводНачальныхОстатков" Name="Ввод начальных остатков" NameUkr="Введення початкових залишків"/>
+	<Item PredefinedName="ОплатаОтПокупателей" Name="Оплата от покупателей" NameUkr="Оплата від покупців"/>
+	<Item PredefinedName="ЛичныеСредстваПредпринимателя" Name="Личные средства предпринимателя" NameUkr="Особисті кошти підприємця"/>
+	<Item PredefinedName="Прочее" Name="Прочее" NameUkr="Інше"/>
+	<Item PredefinedName="ПеремещенияКурсовыеРазницы" Name="Перемещения" NameUkr="Переміщення"/>
+	<Item PredefinedName="ОтрицательнаяКурсоваяРазница" Name="Отрицательная курсовая разница" NameUkr="Негативна курсова різниця"/>
+	<Item PredefinedName="ПоложительнаяКурсоваяРазница" Name="Положительная курсовая разница" NameUkr="Позитивна курсова різниця"/>
+	<Item PredefinedName="ФинансоваяДеятельность" Name="Финансовая деятельность" NameUkr="Фінансова діяльність"/>
+	<Item PredefinedName="ФинансовыеПлатежи" Name="Платежи" NameUkr="Платежі"/>
+	<Item PredefinedName="ФинансовыеПоступления" Name="Поступления" NameUkr="Надходження"/>
+</Items>

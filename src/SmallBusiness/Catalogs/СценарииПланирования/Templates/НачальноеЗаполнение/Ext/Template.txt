@@ -1,0 +1,3 @@
+﻿<Items Description="Начальное заполнение справочника Сценарии планирования" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="Фактический" Name="Фактический" NameUkr="Фактичний"/>
+</Items>

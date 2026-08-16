@@ -1,0 +1,4 @@
+﻿<Items Description="Начальное заполнение справочника Информационные ссылки для форм" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ДомашняяСтраница" Name="Домашняя страница" NameUkr="Домашня сторінка"/>
+	<Item PredefinedName="Форум" Name="Форум" NameUkr="Форум"/>
+</Items>

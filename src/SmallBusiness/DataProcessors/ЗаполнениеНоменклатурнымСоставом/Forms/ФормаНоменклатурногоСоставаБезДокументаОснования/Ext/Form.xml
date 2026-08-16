@@ -1,0 +1,404 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Шапка" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="56"/>
+			<ChildItems>
+				<LabelField name="ИнфНадписьРеквизитыДокумента" id="49">
+					<DataPath>ИнфНадписьРеквизитыДокумента</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<TextColor>style:FieldSelectionBackColor</TextColor>
+					<ContextMenu name="ИнфНадписьРеквизитыДокументаКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ИнфНадписьРеквизитыДокументаРасширеннаяПодсказка" id="57"/>
+				</LabelField>
+				<InputField name="ВидЦен" id="52">
+					<DataPath>Объект.ВидЦен</DataPath>
+					<ContextMenu name="ВидЦенКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ВидЦенРасширеннаяПодсказка" id="58"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Запасы" id="1">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Запасы</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗапасыКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ЗапасыКоманднаяПанель" id="3">
+				<ChildItems>
+					<Button name="ЗапасыКнопкаПодбор" id="55">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Подбор</CommandName>
+						<ExtendedTooltip name="ЗапасыКнопкаПодборРасширеннаяПодсказка" id="59"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ЗапасыРасширеннаяПодсказка" id="60"/>
+			<SearchStringAddition name="ЗапасыСтрокаПоиска" id="61">
+				<AdditionSource>
+					<Item>Запасы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗапасыСтрокаПоискаКонтекстноеМеню" id="62"/>
+				<ExtendedTooltip name="ЗапасыСтрокаПоискаРасширеннаяПодсказка" id="63"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗапасыСостояниеПросмотра" id="64">
+				<AdditionSource>
+					<Item>Запасы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗапасыСостояниеПросмотраКонтекстноеМеню" id="65"/>
+				<ExtendedTooltip name="ЗапасыСостояниеПросмотраРасширеннаяПодсказка" id="66"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗапасыУправлениеПоиском" id="67">
+				<AdditionSource>
+					<Item>Запасы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗапасыУправлениеПоискомКонтекстноеМеню" id="68"/>
+				<ExtendedTooltip name="ЗапасыУправлениеПоискомРасширеннаяПодсказка" id="69"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ЗапасыНоменклатура" id="12">
+					<DataPath>Объект.Запасы.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыНоменклатураКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ЗапасыНоменклатураРасширеннаяПодсказка" id="70"/>
+					<Events>
+						<Event name="OnChange">ЗапасыНоменклатураПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыКодУКТВЭД" id="82">
+					<DataPath>Объект.Запасы.КодУКТВЭД</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Код</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыКодУКТВЭДКонтекстноеМеню" id="83"/>
+					<ExtendedTooltip name="ЗапасыКодУКТВЭДРасширеннаяПодсказка" id="84"/>
+					<Events>
+						<Event name="StartChoice">ЗапасыКодУКТВЭДНачалоВыбора</Event>
+						<Event name="ChoiceProcessing">ЗапасыКодУКТВЭДОбработкаВыбора</Event>
+					</Events>
+				</InputField>
+				<LabelField name="ЗапасыКодУКТВЭДВид" id="85">
+					<DataPath>Объект.Запасы.КодУКТВЭД.Вид</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид кода</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Вид коду</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыКодУКТВЭДВидКонтекстноеМеню" id="86"/>
+					<ExtendedTooltip name="ЗапасыКодУКТВЭДВидРасширеннаяПодсказка" id="87"/>
+				</LabelField>
+				<InputField name="ЗапасыХарактеристика" id="36">
+					<DataPath>Объект.Запасы.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыХарактеристикаКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="ЗапасыХарактеристикаРасширеннаяПодсказка" id="71"/>
+					<Events>
+						<Event name="OnChange">ЗапасыХарактеристикаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыКоличество" id="18">
+					<DataPath>Объект.Запасы.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыКоличествоКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="ЗапасыКоличествоРасширеннаяПодсказка" id="72"/>
+					<Events>
+						<Event name="OnChange">ЗапасыКоличествоПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыЕдиницаИзмерения" id="14">
+					<DataPath>Объект.Запасы.ЕдиницаИзмерения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>8</Width>
+					<ContextMenu name="ЗапасыЕдиницаИзмеренияКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ЗапасыЕдиницаИзмеренияРасширеннаяПодсказка" id="73"/>
+					<Events>
+						<Event name="StartListChoice">ЗапасыЕдиницаИзмеренияНачалоВыбораИзСписка</Event>
+						<Event name="ChoiceProcessing">ЗапасыЕдиницаИзмеренияОбработкаВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыЦена" id="22">
+					<DataPath>Объект.Запасы.Цена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыЦенаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ЗапасыЦенаРасширеннаяПодсказка" id="74"/>
+					<Events>
+						<Event name="OnChange">ЗапасыЦенаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыПроцентСкидкиНаценки" id="24">
+					<DataPath>Объект.Запасы.ПроцентСкидкиНаценки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыПроцентСкидкиНаценкиКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ЗапасыПроцентСкидкиНаценкиРасширеннаяПодсказка" id="75"/>
+					<Events>
+						<Event name="OnChange">ЗапасыПроцентСкидкиНаценкиПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыСумма" id="26">
+					<DataPath>Объект.Запасы.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыСуммаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ЗапасыСуммаРасширеннаяПодсказка" id="76"/>
+					<Events>
+						<Event name="OnChange">ЗапасыСуммаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыСтавкаНДС" id="28">
+					<DataPath>Объект.Запасы.СтавкаНДС</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыСтавкаНДСКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ЗапасыСтавкаНДСРасширеннаяПодсказка" id="77"/>
+					<Events>
+						<Event name="OnChange">ЗапасыСтавкаНДСПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЗапасыСуммаНДС" id="32">
+					<DataPath>Объект.Запасы.СуммаНДС</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыСуммаНДСКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ЗапасыСуммаНДСРасширеннаяПодсказка" id="78"/>
+				</InputField>
+				<InputField name="ЗапасыВсего" id="34">
+					<DataPath>Объект.Запасы.Всего</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗапасыВсегоКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ЗапасыВсегоРасширеннаяПодсказка" id="79"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="Подвал" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підвал</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підвал</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ПодвалРасширеннаяПодсказка" id="80"/>
+			<ChildItems>
+				<Button name="КнопкаОК" id="54">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.ОК</CommandName>
+					<ExtendedTooltip name="КнопкаОКРасширеннаяПодсказка" id="81"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ЗаполнениеНоменклатурнымСоставом</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ИнфНадписьРеквизитыДокумента" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Инф надпись реквизиты документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Інф напис реквізити документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СуммаВключаетНДС" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма включает НДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Сума включає ПДВ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВалютаДокумента" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Валюта документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Дата" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Дата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Компания" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Компания</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Компанія</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьНовуюФормуПодбораНоменклатуры" id="7">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОК" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОК</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Подбор" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підбір</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підбір</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Подбор</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

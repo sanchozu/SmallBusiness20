@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Subsystem uuid="73e40ac9-c818-475a-80d6-ef97b93a3bfd">
+		<Properties>
+			<Name>Телефония</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телефония</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Телефонія</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<IncludeHelpInContents>true</IncludeHelpInContents>
+			<IncludeInCommandInterface>false</IncludeInCommandInterface>
+			<UseOneCommand>false</UseOneCommand>
+			<Explanation/>
+			<Picture/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.УдалитьИспользоватьТелефонию</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ТелефонияВызовСервера</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ТелефонияСервер</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ВыборЗначенияКонтактнойИнформации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ТелефонныйЗвонокВходящий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ТелефонныйЗвонокИсходящий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.НастройкиТелефонии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОбщиеНастройкиТелефонии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.НеобрабатываемыеТелефонныеНомера</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ТекущиеВходящиеЗвонки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">277efbbf-d2a5-4e80-9adc-1a91dfecc275</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеЗвонков</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Событие</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Enum.ВходящееИсходящееСобытие</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ТелефонияПереопределяемый</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ТелефонияКлиент</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.КоллекцияСобытий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">WebService.MobileService</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.ИспользоватьМобильнуюТелефонию</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">FunctionalOption.ИспользоватьМобильнуюТелефонию</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.ТелефонныйЗвонокНеотвеченный</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ТелефонияГлобальный</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Constant.УдалитьТелефонияЖурналЗвонковОбновлен</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ТелефонияВызовСервераПовтИсп</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.МобильнаяТелефония</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">EventSubscription.ОчиститьВходящиеЗвонки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ДанныеЗвонковЛогирование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">4f85c73d-87b5-44ae-8dbf-585836eb93ad</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">84cee027-f3b7-4b93-affe-7b3507d238be</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">b0dd1081-20b6-41fc-9240-2fd147c432dd</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects/>
+	</Subsystem>
+</MetaDataObject>

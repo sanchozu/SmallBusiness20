@@ -1,0 +1,7 @@
+﻿<Items Description="Начальное заполнение справочника Виды налогов" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="ВзносыФОТ" Name="Взносы на ФОТ" NameUkr="Внески до ФОП"/>
+	<Item PredefinedName="Взносы" Name="Взносы работников из зарплаты" NameUkr="Внески працівників із зарплати"/>
+	<Item PredefinedName="ВоенныйСбор" Name="Военный сбор" NameUkr="Військовий збір"/>
+	<Item PredefinedName="ЕСВ" Name="Единый социальный взнос" NameUkr="Єдиний соціальний внесок"/>
+	<Item PredefinedName="ОплатаТруда" Name="Оплата труда" NameUkr="Оплата праці"/>
+</Items>

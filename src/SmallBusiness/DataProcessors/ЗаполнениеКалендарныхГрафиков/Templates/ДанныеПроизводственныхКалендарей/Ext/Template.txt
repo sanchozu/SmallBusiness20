@@ -1,0 +1,2 @@
+﻿<Items Description="Данные производственного календаря" Columns="Calendar,Year,DayType,Date,SwapDate">
+</Items>

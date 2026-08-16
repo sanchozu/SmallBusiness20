@@ -1,0 +1,4 @@
+﻿<Items Description="Начальное заполнение справочника Фискальные способы оплат" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="Карта" Name="Карта" NameUkr="Картка"/>
+	<Item PredefinedName="Наличные" Name="Наличные средства" NameUkr="Готівкові кошти"/>
+</Items>

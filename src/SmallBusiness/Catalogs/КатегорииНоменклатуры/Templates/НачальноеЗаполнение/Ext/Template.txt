@@ -1,0 +1,3 @@
+﻿<Items Description="Начальное заполнение справочника Категории номенклатуры" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="БезКатегории" Name="&lt;Без категории&gt;" NameUkr="&lt;Без категорії&gt;"/>
+</Items>

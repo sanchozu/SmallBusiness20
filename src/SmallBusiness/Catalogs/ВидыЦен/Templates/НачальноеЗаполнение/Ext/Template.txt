@@ -1,0 +1,4 @@
+﻿<Items Description="Начальное заполнение справочника Виды цен" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="Оптовая" Name="Оптовая цена" NameUkr="Оптова ціна"/>
+	<Item PredefinedName="Учетная" Name="Учетная цена" NameUkr="Облікова ціна"/>
+</Items>

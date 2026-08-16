@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Subsystem uuid="8ef381c0-8b1c-4883-83e9-4daacb118567">
+		<Properties>
+			<Name>ИнтернетПоддержкаПользователейВнедрение</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Интернет поддержка пользователей внедрение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Інтернет підтримка користувачів впровадження</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<IncludeHelpInContents>true</IncludeHelpInContents>
+			<IncludeInCommandInterface>false</IncludeInCommandInterface>
+			<UseOneCommand>false</UseOneCommand>
+			<Explanation/>
+			<Picture/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">2e57ed22-0485-4416-9c6b-799ed8310d8a</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d9e53210-81aa-4107-92bd-32e206f86b57</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">7abfe776-e965-4c8f-807a-76a527a3a3aa</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">f992e605-dc23-4d6f-ac14-e00da7215e42</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d6fb23a1-bc42-4fa1-8006-53a179ba4bf9</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.МониторПортала1СИТСУНФ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.ПолучениеОбновленийПрограммыУНФ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.РаботаСКонтрагентамиУНФ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.РаботаСКонтрагентамиУНФКлиентСервер</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">6639c317-fc3b-45dc-a7af-0051f579b428</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">60154953-f4ff-4f84-b921-f6becf6aa8a3</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">b0a61f97-750c-4e2a-bd0c-4b01dfeddf87</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">d30e7ba0-87ce-483b-b4f1-6b0ec8559d6a</xr:Item>
+			</Content>
+		</Properties>
+		<ChildObjects/>
+	</Subsystem>
+</MetaDataObject>

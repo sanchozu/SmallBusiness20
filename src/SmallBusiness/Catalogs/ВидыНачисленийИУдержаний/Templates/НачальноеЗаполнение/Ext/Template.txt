@@ -1,0 +1,27 @@
+﻿<Items Description="Начальное заполнение справочника Виды начислений и удержаний" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование">
+	<Item PredefinedName="ВзносыФОТ" Name="Взносы ФОТ" NameUkr="Внески  ФОП"/>
+	<Item PredefinedName="БезработицаФОТ" Name="Безработица ФОТ (основной состав)" NameUkr="Безробіття ФОП (основний склад)"/>
+	<Item PredefinedName="ЕСВ_ФОТ_инв" Name="ЕСВ ФОТ (инвалиды)" NameUkr="ЄСВ ФОП (інваліди)"/>
+	<Item PredefinedName="ЕСВ_ФОТ" Name="ЕСВ ФОТ (основной состав)" NameUkr="ЄСВ ФОП (основний склад)"/>
+	<Item PredefinedName="ПенсионныйФОТИнв" Name="Пенсионный ФОТ (инвалиды)" NameUkr="Пенсійний ФОП (інваліди)"/>
+	<Item PredefinedName="ПенсионныйФОТ" Name="Пенсионный ФОТ (основной состав)" NameUkr="Пенсійний ФОП (основний склад)"/>
+	<Item PredefinedName="СоцстрахНесчФОТ" Name="Соцстрах от несч. сл. ФОТ (основной состав)" NameUkr="Соцстрах від нещ. вип. ФОП (основний склад)"/>
+	<Item PredefinedName="СоцстрахФОТ" Name="Соцстрах ФОТ (основной состав)" NameUkr="Соцстрах ФОП (основний склад)"/>
+	<Item PredefinedName="Взносы" Name="Взносы работников из зарплаты" NameUkr="Внески працівників із зарплати"/>
+	<Item PredefinedName="Безработица" Name="Безработица (работник)" NameUkr="Безробіття (працівник)"/>
+	<Item PredefinedName="ЕСВ_работник" Name="ЕСВ (работник)" NameUkr="ЄСВ (працівник)"/>
+	<Item PredefinedName="Пенсионный1_2" Name="Пенсионный (работник, 1-2%)" NameUkr="Пенсійний (працівник, 1-2%)"/>
+	<Item PredefinedName="Пенсионный1_5" Name="Пенсионный (работник, бюджетник или летчик)" NameUkr="Пенсійний (працівник, бюджетник або льотчик)"/>
+	<Item PredefinedName="Соцстрах" Name="Соцстрах (работник)" NameUkr="Соцстрах (працівник)"/>
+	<Item PredefinedName="ОплатаТруда" Name="Оплата труда" NameUkr="Оплата праці"/>
+	<Item PredefinedName="МинОплатаТруда" Name="Минимальная оплата труда" NameUkr="Мінімальна оплата праці"/>
+	<Item PredefinedName="НДФЛ" Name="НДФЛ" NameUkr="ПДФО"/>
+	<Item PredefinedName="ПрожиточныйМинимум" Name="Прожиточный минимум" NameUkr="Прожитковий мінімум"/>
+	<Item PredefinedName="ВоенныйСбор" Name="Военный сбор" NameUkr="Військовий збір"/>
+	<Item PredefinedName="ЕСВ" Name="Единый социальный взнос" NameUkr="Єдиний соціальний внесок"/>
+	<Item PredefinedName="ПогашениеЗаймаИзЗарплаты" Name="Погашение займа из зарплаты" NameUkr="Погашення позики із зарплати"/>
+	<Item PredefinedName="ПроцентыПоЗайму" Name="Проценты по займу" NameUkr="Відсотки за позикою"/>
+	<Item PredefinedName="СдельнаяОплата" Name="Сдельная оплата" NameUkr="Відрядна оплата"/>
+	<Item PredefinedName="СдельнаяОплатаПроцент" Name="Сдельная оплата (процент)" NameUkr="Відрядна оплата (відсоток)"/>
+	<Item PredefinedName="ФиксированнаяСумма" Name="Сдельная оплата (фиксированная сумма)" NameUkr="Відрядна оплата (фіксована сума)"/>
+</Items>

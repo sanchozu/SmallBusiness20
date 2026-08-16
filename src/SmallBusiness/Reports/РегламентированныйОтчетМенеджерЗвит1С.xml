@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.16">
+	<Report uuid="b17c3672-95e2-41d4-a939-e3b57ba9e0fd">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.РегламентированныйОтчетМенеджерЗвит1С" category="Object">
+				<xr:TypeId>a4065a0f-788e-4f04-b950-d02ad6b918f2</xr:TypeId>
+				<xr:ValueId>8ef7e84c-f67e-4c5e-b4d4-2dddc3e4faa8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.РегламентированныйОтчетМенеджерЗвит1С" category="Manager">
+				<xr:TypeId>947b03c4-8bf6-484e-a049-1d98124b78a5</xr:TypeId>
+				<xr:ValueId>b0425d2d-c6b3-454a-8c83-5c97022851c4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>РегламентированныйОтчетМенеджерЗвит1С</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер по работе с системой "FREDO Звіт"</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Менеджер по роботі з системою "FREDO Звіт"</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Регл.</Comment>
+			<UseStandardCommands>false</UseStandardCommands>
+			<DefaultForm>Report.РегламентированныйОтчетМенеджерЗвит1С.Form.Форма</DefaultForm>
+			<AuxiliaryForm/>
+			<MainDataCompositionSchema/>
+			<DefaultSettingsForm/>
+			<AuxiliarySettingsForm/>
+			<DefaultVariantForm/>
+			<VariantsStorage/>
+			<SettingsStorage/>
+			<IncludeHelpInContents>true</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>ОсновнаяФорма</Form>
+			<Form>Форма</Form>
+			<Form>ФормаВыгрузкиИПроверкиНалоговыхДокументов</Form>
+			<Form>ФормаЗагрузкиВходящихНалоговыхДокументов</Form>
+			<Form>ФормаВыгрузкиПервичныхДокументов</Form>
+			<Form>ФормаЗагрузкиПервичныхДокументов</Form>
+			<Template>ZvitAPI_dll</Template>
+			<Command uuid="a5e5ec12-b51b-4a4e-9d14-19b98af70192">
+				<Properties>
+					<Name>ВыгрузитьВ1СЗвитИсходящиеНалоговыеДокументы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгрузить в FREDO Звіт</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Вивантажити в FREDO Звіт</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Group>CommandGroup.Выгрузка</Group>
+					<CommandParameterType>
+						<v8:Type>cfg:DocumentRef.Приложение2КНалоговойНакладной</v8:Type>
+						<v8:Type>cfg:DocumentRef.НалоговаяНакладная</v8:Type>
+					</CommandParameterType>
+					<ParameterUseMode>Multiple</ParameterUseMode>
+					<ModifiesData>false</ModifiesData>
+					<Representation>Auto</Representation>
+					<ToolTip/>
+					<Picture/>
+					<Shortcut/>
+					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
+				</Properties>
+			</Command>
+			<Command uuid="58cd92d6-838b-4d05-8d86-51f8f704436a">
+				<Properties>
+					<Name>ВыгрузитьВ1СЗвитВходящиеНалоговыеДокументы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправить запрос и проверить состояние регистрации в "FREDO Звіт"</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відправити запит і перевірити стан реєстрації в "FREDO Звіт"</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Group>CommandGroup.Выгрузка</Group>
+					<CommandParameterType>
+						<v8:Type>cfg:DocumentRef.РегистрацияВходящегоНалоговогоДокумента</v8:Type>
+					</CommandParameterType>
+					<ParameterUseMode>Multiple</ParameterUseMode>
+					<ModifiesData>false</ModifiesData>
+					<Representation>Auto</Representation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправить запрос и проверить состояние регистрации в "FREDO Звіт"</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відправити запит і перевірити стан реєстрації в "FREDO Звіт"</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Picture/>
+					<Shortcut/>
+					<OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
+				</Properties>
+			</Command>
+		</ChildObjects>
+	</Report>
+</MetaDataObject>

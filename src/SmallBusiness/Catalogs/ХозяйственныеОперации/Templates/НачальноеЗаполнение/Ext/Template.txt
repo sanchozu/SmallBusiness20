@@ -1,0 +1,157 @@
+﻿<Items Description="Начальное заполнение справочника Хозяйственные операции" Columns="PredefinedName,Name#" ColumnNames="ИмяПредопределенного,Наименование" Config="ЗаполнениеТолькоСинонимов">
+	<Item PredefinedName="Аванс" Name="Аванс" NameUkr="Аванс"/>
+	<Item PredefinedName="АвансовыйОтчет" Name="Авансовый отчет" NameUkr="Авансовий звіт"/>
+	<Item PredefinedName="АктВыполненныхРабот" Name="Акт выполненных работ" NameUkr="Акт виконаних робіт"/>
+	<Item PredefinedName="АмортизацияВА" Name="Амортизация имущества" NameUkr="Амортизація майна"/>
+	<Item PredefinedName="Бюджет" Name="Бюджет" NameUkr="Бюджет"/>
+	<Item PredefinedName="ВводНачальныхОстатков" Name="Ввод начальных остатков" NameUkr="Введення початкових залишків"/>
+	<Item PredefinedName="Взаимозачет" Name="Взаимозачет" NameUkr="Взаємозалік"/>
+	<Item PredefinedName="ВзносНаличными" Name="Взнос наличными" NameUkr="Внесок готівкою"/>
+	<Item PredefinedName="ВзносНаличнымиВБанк" Name="Взнос наличными в банк" NameUkr="Внесок готівкою в банк"/>
+	<Item PredefinedName="Внешнее" Name="Внешнее задание на работу" NameUkr="Зовнішнє завдання на роботу"/>
+	<Item PredefinedName="Внутреннее" Name="Внутреннее задание на работу" NameUkr="Внутрішнє завдання на роботу"/>
+	<Item PredefinedName="ВозвратЗаймаСотрудником" Name="Возврат займа сотрудником" NameUkr="Повернення позики співробітником"/>
+	<Item PredefinedName="ВозвратИзПереработки" Name="Возврат из переработки" NameUkr="Повернення з переробки"/>
+	<Item PredefinedName="ВозвратИзСервисногоЦентра" Name="Возврат из сервисного центра" NameUkr="Повернення з сервісного центру"/>
+	<Item PredefinedName="ВозвратИзЭксплуатации" Name="Возврат из эксплуатации" NameUkr="Повернення з експлуатації"/>
+	<Item PredefinedName="ВозвратКомитенту" Name="Возврат комитенту" NameUkr="Повернення комітенту"/>
+	<Item PredefinedName="ВозвратОплатыПокупателю" Name="Возврат оплаты на карту покупателя" NameUkr="Повернення оплати на карту покупця"/>
+	<Item PredefinedName="ВозвратОтКомиссионера" Name="Возврат от комиссионера" NameUkr="Повернення від комісіонера"/>
+	<Item PredefinedName="ВозвратОтПереработчика" Name="Возврат от переработчика" NameUkr="Повернення від переробника"/>
+	<Item PredefinedName="ВозвратОтПокупателя" Name="Возврат от покупателя" NameUkr="Повернення від покупця"/>
+	<Item PredefinedName="ВозвратПоставщику" Name="Возврат поставщику" NameUkr="Повернення постачальнику"/>
+	<Item PredefinedName="ВозвратПродажиВКредит" Name="Возврат продажи в кредит" NameUkr="Повернення продажу в кредит"/>
+	<Item PredefinedName="ВозвратСОтветХранения" Name="Возврат с ответ. хранения" NameUkr="Повернення з відповід. зберігання"/>
+	<Item PredefinedName="Возмещение" Name="Возмещение" NameUkr="Відшкодування"/>
+	<Item PredefinedName="ВыдачаЗаймаСотруднику" Name="Выдача займа сотруднику" NameUkr="Видача позики співробітнику"/>
+	<Item PredefinedName="ВыдачаИзРемонта" Name="Выдача из ремонта" NameUkr="Видача з ремонту"/>
+	<Item PredefinedName="ВыработкаВА" Name="Выработка имущества" NameUkr="Вироблення майна"/>
+	<Item PredefinedName="Доверенность" Name="Доверенность" NameUkr="Довіреність"/>
+	<Item PredefinedName="ДоговорЗаймаСотруднику" Name="Договор займа сотруднику" NameUkr="Договір позики співробітнику"/>
+	<Item PredefinedName="КредитПолученный" Name="Договор кредита (полученного)" NameUkr="Договір кредиту (отриманого)"/>
+	<Item PredefinedName="ДополнительныеРасходы" Name="Дополнительные расходы" NameUkr="Додаткові витрати"/>
+	<Item PredefinedName="ЗаказНаЗакупку" Name="Заказ на закупку" NameUkr="Замовлення на закупівлю"/>
+	<Item PredefinedName="ЗаказНаПереработку" Name="Заказ на переработку" NameUkr="Замовлення на переробку"/>
+	<Item PredefinedName="ЗаказНаПродажу" Name="Заказ на продажу" NameUkr="Замовлення на продаж"/>
+	<Item PredefinedName="ЗаказНаряд" Name="Заказ наряд" NameUkr="Замовлення наряд"/>
+	<Item PredefinedName="ЗакрытиеМесяца" Name="Закрытие месяца" NameUkr="Закриття місяця"/>
+	<Item PredefinedName="Зарплата" Name="Зарплата" NameUkr="Зарплата"/>
+	<Item PredefinedName="ЗарплатаСотруднику" Name="Зарплата сотруднику" NameUkr="Зарплата співробітнику"/>
+	<Item PredefinedName="ЗачетАвансовПокупателя" Name="Зачет авансов покупателя" NameUkr="Залік авансів покупця"/>
+	<Item PredefinedName="ЗачетАвансовПоставщику" Name="Зачет авансов поставщику" NameUkr="Залік авансів постачальнику"/>
+	<Item PredefinedName="РасходДСПлан" Name="Заявка на расход денег" NameUkr="Заявка на витрату коштів"/>
+	<Item PredefinedName="ИзменениеПараметровВА" Name="Изменение параметров имущества" NameUkr="Зміна параметрів майна"/>
+	<Item PredefinedName="ИзменениеСпособаОплаты" Name="Изменение способа оплаты" NameUkr="Зміна способу оплати"/>
+	<Item PredefinedName="ИнвентаризацияЗапасов" Name="Инвентаризация запасов" NameUkr="Інвентаризація запасів"/>
+	<Item PredefinedName="ИсправлениеОшибки" Name="Исправление в первичных документах" NameUkr="Виправлення в первинних документах"/>
+	<Item PredefinedName="Корректировка" Name="Корректировка" NameUkr="Коригування"/>
+	<Item PredefinedName="КорректировкаАванса" Name="Корректировка аванса" NameUkr="Коригування авансу"/>
+	<Item PredefinedName="КорректировкаДолгаПокупателя" Name="Корректировка долга покупателя" NameUkr="Коригування боргу покупця"/>
+	<Item PredefinedName="КорректировкаДолгаПоставщику" Name="Корректировка долга поставщику" NameUkr="Коригування боргу постачальнику"/>
+	<Item PredefinedName="СогласованноеИзменение" Name="Корректировка по согласованию сторон" NameUkr="Коригування за погодженням сторін"/>
+	<Item PredefinedName="КорректировкаРегистров" Name="Корректировка регистров" NameUkr="Коригування регістрів"/>
+	<Item PredefinedName="ЛичныеСредстваПредпринимателя" Name="Личные средства предпринимателя" NameUkr="Особисті кошти підприємця"/>
+	<Item PredefinedName="МассоваяРассылка" Name="Массовая рассылка" NameUkr="Масове розсилання"/>
+	<Item PredefinedName="НаАвансКомитента" Name="На аванс комитента" NameUkr="На аванс комітента"/>
+	<Item PredefinedName="НаРасходы" Name="На расходы" NameUkr="На витрати"/>
+	<Item PredefinedName="Налоги" Name="Налоги" NameUkr="Податки"/>
+	<Item PredefinedName="Начисление" Name="Начисление" NameUkr="Нарахування"/>
+	<Item PredefinedName="НачислениеЗарплаты" Name="Начисление зарплаты" NameUkr="Нарахування зарплати"/>
+	<Item PredefinedName="НачисленияПоЗаймамСотрудникам" Name="Начисления по займам сотрудникам" NameUkr="Нарахування за позиками співробітникам"/>
+	<Item PredefinedName="НачисленияПоКредитам" Name="Начисления по кредитам" NameUkr="Нарахування за кредитами"/>
+	<Item PredefinedName="Операция" Name="Операция" NameUkr="Операція"/>
+	<Item PredefinedName="Оплата" Name="Оплата" NameUkr="Оплата"/>
+	<Item PredefinedName="ОприходованиеЗапасов" Name="Оприходование запасов" NameUkr="Оприбуткування запасів"/>
+	<Item PredefinedName="ОтКурьерскойКомпанииПочты" Name="От курьерской компании или почты" NameUkr="Від кур`єрської компанії або пошти"/>
+	<Item PredefinedName="ОтПодотчетника" Name="От подотчетника" NameUkr="Від підзвітника"/>
+	<Item PredefinedName="ОтПокупателя" Name="От покупателя" NameUkr="Від покупця"/>
+	<Item PredefinedName="ОтПоставщика" Name="От поставщика (возврат)" NameUkr="Від постачальника (повернення)"/>
+	<Item PredefinedName="ПоступлениеОплатыПоКредитам" Name="От продаж в кредит" NameUkr="Від продажів в кредит"/>
+	<Item PredefinedName="ОтчетКомиссионера" Name="Отчет комиссионера о продажах" NameUkr="Звіт комісіонера про продажі"/>
+	<Item PredefinedName="ОтчетКомитенту" Name="Отчет комитенту" NameUkr="Звіт комітенту"/>
+	<Item PredefinedName="ОтчетОПереработке" Name="Отчет о переработке" NameUkr="Звіт про переробку"/>
+	<Item PredefinedName="ОтчетОРозничныхПродажах" Name="Отчет о розничных продажах" NameUkr="Звіт про роздрібні продажі"/>
+	<Item PredefinedName="ОтчетПереработчика" Name="Отчет переработчика" NameUkr="Звіт переробника"/>
+	<Item PredefinedName="ПоступлениеОплатыПоКартам" Name="Отчет эквайрера" NameUkr="Звіт еквайрера"/>
+	<Item PredefinedName="ВозвратОплатыНаПлатежныеКарты" Name="Отчет эквайрера" NameUkr="Звіт еквайрера"/>
+	<Item PredefinedName="ПереводНаДругойСчет" Name="Перевод на другой счет" NameUkr="Переказ на інший рахунок"/>
+	<Item PredefinedName="ПереводСДругогоСчета" Name="Перевод с другого счета" NameUkr="Переказ з іншого рахунку"/>
+	<Item PredefinedName="ПередачаВПереработку" Name="Передача в переработку" NameUkr="Передача в переробку"/>
+	<Item PredefinedName="ПередачаВСервисныйЦентр" Name="Передача в сервисный центр" NameUkr="Передача в сервісний центр"/>
+	<Item PredefinedName="ПередачаВЭксплуатацию" Name="Передача в эксплуатацию" NameUkr="Передача в експлуатацію"/>
+	<Item PredefinedName="ПередачаНаКомиссию" Name="Передача на комиссию" NameUkr="Передача на комісію"/>
+	<Item PredefinedName="ПередачаНаОтветХранение" Name="Передача на ответ. хранение" NameUkr="Передача на відповід. зберігання"/>
+	<Item PredefinedName="Перемещение" Name="Перемещение" NameUkr="Переміщення"/>
+	<Item PredefinedName="ПеремещениеВКассуККМ" Name="Перемещение в кассу ККМ" NameUkr="Переміщення в касу ККМ"/>
+	<Item PredefinedName="ПеремещениеДС" Name="Перемещение денег" NameUkr="Переміщення коштів"/>
+	<Item PredefinedName="ПеремещениеДСПлан" Name="Перемещение ДСПлан" NameUkr="Переміщення ГКПлан"/>
+	<Item PredefinedName="ПеремещениеИИзменениеСпособаОплаты" Name="Перемещение и изменение способа оплаты" NameUkr="Переміщення і зміна способу оплати"/>
+	<Item PredefinedName="ИзНесколькихВОдну" Name="Перемещение по ячейкам из нескольких в одну" NameUkr="Переміщення по комірках з декількох в одну"/>
+	<Item PredefinedName="ИзОднойВНесколько" Name="Перемещение по ячейкам из одной в несколько" NameUkr="Переміщення по комірках з однієї в декілька"/>
+	<Item PredefinedName="ПереоценкаВРозницеСуммовойУчет" Name="Переоценка в рознице суммовой учет" NameUkr="Переоцінка в роздробі сумовий облік"/>
+	<Item PredefinedName="ПересортицаЗапасов" Name="Пересортица запасов" NameUkr="Пересортиця запасів"/>
+	<Item PredefinedName="ПереуступкаДолгаПокупателя" Name="Переуступка долга покупателя" NameUkr="Переуступка боргу покупця"/>
+	<Item PredefinedName="ПереуступкаДолгаПоставщику" Name="Переуступка долга поставщику" NameUkr="Переуступка боргу постачальнику"/>
+	<Item PredefinedName="ПеречислениеНалога" Name="Перечисление налога" NameUkr="Перерахування податку"/>
+	<Item PredefinedName="ПланПродаж" Name="План продаж" NameUkr="План продажів"/>
+	<Item PredefinedName="Подотчетнику" Name="Подотчетнику" NameUkr="Підзвітнику"/>
+	<Item PredefinedName="Покупателю" Name="Покупателю (возврат)" NameUkr="Покупцю (повернення)"/>
+	<Item PredefinedName="ПокупкаВалюты" Name="Покупка валюты" NameUkr="Купівля валюти"/>
+	<Item PredefinedName="ПолучениеНаличныхВБанке" Name="Получение наличных в банке" NameUkr="Отримання готівки в банку"/>
+	<Item PredefinedName="Поставщику" Name="Поставщику" NameUkr="Постачальнику"/>
+	<Item PredefinedName="Поступление" Name="Поступление" NameUkr="Надходження"/>
+	<Item PredefinedName="ПоступлениеДСПлан" Name="Поступление денег (план)" NameUkr="Надходження коштів (план)"/>
+	<Item PredefinedName="ПоступлениеОплатыОтПокупателя" Name="Поступление оплаты картой от покупателя" NameUkr="Надходження оплати карткою від покупця"/>
+	<Item PredefinedName="ПоступлениеОтПоставщика" Name="Поступление от поставщика" NameUkr="Надходження від постачальника"/>
+	<Item PredefinedName="ПриемВПереработку" Name="Прием в переработку" NameUkr="Прийом в переробку"/>
+	<Item PredefinedName="ПриемИПередачаВРемонт" Name="Прием и передача в ремонт" NameUkr="Прийом і передача у ремонт"/>
+	<Item PredefinedName="ПриемНаКомиссию" Name="Прием на комиссию" NameUkr="Прийом на комісію"/>
+	<Item PredefinedName="ПриемНаОтветХранение" Name="Прием на ответ. хранение" NameUkr="Прийом на відповід. зберігання"/>
+	<Item PredefinedName="ПриемНаРаботу" Name="Прием на работу" NameUkr="Прийом на роботу"/>
+	<Item PredefinedName="ПринятиеКУчетуВА" Name="Принятие к учету" NameUkr="Прийняття до обліку"/>
+	<Item PredefinedName="ПриходныйОрдер" Name="Приходный ордер" NameUkr="Прибутковий ордер"/>
+	<Item PredefinedName="Продажа" Name="Продажа" NameUkr="Продаж"/>
+	<Item PredefinedName="ПередачаВА" Name="Продажа имущества" NameUkr="Продаж майна"/>
+	<Item PredefinedName="ПродажаПокупателю" Name="Продажа покупателю" NameUkr="Продаж покупцю"/>
+	<Item PredefinedName="Прочее" Name="Прочее" NameUkr="Інше"/>
+	<Item PredefinedName="ПрочиеРасходы" Name="Прочие затраты (расходы)" NameUkr="Інші витрати"/>
+	<Item PredefinedName="ПрочиеРасчеты" Name="Прочие расчеты" NameUkr="Інші розрахунки"/>
+	<Item PredefinedName="ПрочийВзаимозачет" Name="Прочий взаимозачет" NameUkr="Інший взаємозалік"/>
+	<Item PredefinedName="Разборка" Name="Разборка" NameUkr="Розборка"/>
+	<Item PredefinedName="РаспределениеЗатрат" Name="Распределение затрат" NameUkr="Розподіл витрат"/>
+	<Item PredefinedName="РасходныйОрдер" Name="Расходный ордер" NameUkr="Видатковий ордер"/>
+	<Item PredefinedName="РасчетыПоКредитам" Name="Расчеты по кредитам" NameUkr="Розрахунки за кредитами"/>
+	<Item PredefinedName="РезервированиеЗапасов" Name="Резервирование запасов" NameUkr="Резервування запасів"/>
+	<Item PredefinedName="РозничнаяВыручка" Name="Розничная выручка" NameUkr="Роздрібний виторг"/>
+	<Item PredefinedName="РозничнаяВыручкаСуммовойУчет" Name="Розничная выручка (суммовой учет)" NameUkr="Роздрібний виторг (сумовий облік)"/>
+	<Item PredefinedName="Сборка" Name="Сборка" NameUkr="Зборка"/>
+	<Item PredefinedName="СверкаВзаиморасчетов" Name="Сверка взаиморасчетов" NameUkr="Звірка взаєморозрахунків"/>
+	<Item PredefinedName="СдельныйНаряд" Name="Сдельный наряд" NameUkr="Відрядний наряд"/>
+	<Item PredefinedName="СнятиеНаличных" Name="Снятие наличных" NameUkr="Зняття готівки"/>
+	<Item PredefinedName="Событие" Name="Событие" NameUkr="Подія"/>
+	<Item PredefinedName="СписаниеЗапасов" Name="Списание запасов" NameUkr="Списання запасів"/>
+	<Item PredefinedName="СписаниеВА" Name="Списание имущества" NameUkr="Списання майна"/>
+	<Item PredefinedName="СписаниеНаРасходы" Name="Списание на расходы" NameUkr="Списання на витрати"/>
+	<Item PredefinedName="СуммовыеРазницы" Name="Суммовые разницы" NameUkr="Сумові різниці"/>
+	<Item PredefinedName="СчетНаОплату" Name="Счет на оплату" NameUkr="Рахунок на оплату"/>
+	<Item PredefinedName="СчетНаОплатуПоставщика" Name="Счет на оплату (полученный)" NameUkr="Рахунок на оплату (отриманий)"/>
+	<Item PredefinedName="Табель" Name="Табель" NameUkr="Табель"/>
+	<Item PredefinedName="Увольнение" Name="Увольнение" NameUkr="Звільнення"/>
+	<Item PredefinedName="УчетВремени" Name="Учет времени" NameUkr="Облік часу"/>
+	<Item PredefinedName="ЧекККМ" Name="Чек ККМ" NameUkr="Чек ККМ"/>
+	<Item PredefinedName="ЧекККМВозврат" Name="Чек ККМ на возврат" NameUkr="Чек ККМ на повернення"/>
+	<Item PredefinedName="ОтчетКомиссионераОСписании" Name="Отчет комиссионера о списании" NameUkr="Звіт комісіонера про списання"/>
+	<Item PredefinedName="ОтчетКомиссионераОВозвратах" Name="Отчет комиссионера о возвратах" NameUkr="Звіт комісіонера про повернення"/>
+	<Item PredefinedName="ПереоценкаТоваровНаКомиссии" Name="Переоценка товаров на комиссии" NameUkr="Переоцінка товарів на комісії"/>
+	<Item PredefinedName="РасходыПриИмпорте" Name="Расходы при импорте товаров" NameUkr="Витрати при імпорті товарів"/>
+	<Item PredefinedName="АвтоЗаполнен" Name="Авто: заполнен" NameUkr="Авто: заповнений"/>
+	<Item PredefinedName="АвтоТребуетЗаполнения" Name="Авто: требует заполнения" NameUkr="Авто: потребує заповнення"/>
+	<Item PredefinedName="КомиссияБанка" Name="Комиссия банка" NameUkr="Комісія банка"/>
+	<Item PredefinedName="НашейОрганизации" Name="Нашей организации" NameUkr="Нашій організації"/>
+	<Item PredefinedName="ОтНашейОрганизации" Name="От нашей организации" NameUkr="Від нашої організації"/>
+	<Item PredefinedName="ПередачаТоваровМеждуОрганизациями" Name="Передача товаров между организациями" NameUkr="Передача товарів між організаціями"/>
+	<Item PredefinedName="РучноеЗаполнение" Name="Ручное заполнение" NameUkr="Ручне заповнення"/>
+	<Item PredefinedName="АктОРасхождениях" Name="Акт о расхождениях" NameUkr="Акт про розбіжності"/>
+	<Item PredefinedName="АктОРасхожденияхПолученный" Name="Акт о расхождениях полученный" NameUkr="Акт про розбіжності отриманий"/>
+	<Item PredefinedName="ЗаказНаПеремещение" Name="Заказ на перемещение" NameUkr="Замовлення на переміщення"/>
+</Items>
